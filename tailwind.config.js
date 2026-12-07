@@ -3,24 +3,31 @@ export default {
   content: ['./src/**/*.{html,svelte,js,ts}'],
   theme: {
     extend: {
+      colors: {
+        ink: { DEFAULT: '#0E1530', soft: '#3B4256', muted: '#5F6478' },
+        paper: '#FAF7F2',
+        line: '#E9E3D8',
+      },
       fontFamily: {
-        sans: ['Manrope', 'ui-sans-serif', 'system-ui', 'sans-serif'],
-        display: ['Fraunces', 'ui-serif', 'Georgia', 'serif'],
+        sans: ['"Plus Jakarta Sans"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        display: ['"Bricolage Grotesque"', '"Plus Jakarta Sans"', 'ui-sans-serif', 'sans-serif'],
       },
       fontSize: {
-        'fluid-xs': ['clamp(0.72rem, 0.66rem + 0.30vw, 0.86rem)', { lineHeight: '1.5' }],
-        'fluid-sm': ['clamp(0.85rem, 0.78rem + 0.35vw, 1.00rem)', { lineHeight: '1.55' }],
-        'fluid-base': ['clamp(1.00rem, 0.92rem + 0.45vw, 1.20rem)', { lineHeight: '1.6' }],
-        'fluid-lg': ['clamp(1.20rem, 1.05rem + 0.75vw, 1.55rem)', { lineHeight: '1.35' }],
-        'fluid-xl': ['clamp(1.50rem, 1.25rem + 1.30vw, 2.10rem)', { lineHeight: '1.2' }],
-        'fluid-2xl': ['clamp(1.90rem, 1.50rem + 2.10vw, 2.90rem)', { lineHeight: '1.12' }],
-        'fluid-3xl': ['clamp(2.10rem, 1.60rem + 2.60vw, 3.40rem)', { lineHeight: '1.08' }],
+        'fluid-xs': ['clamp(0.75rem, 0.69rem + 0.28vw, 0.875rem)', { lineHeight: '1.5' }],
+        'fluid-sm': ['clamp(0.875rem, 0.8rem + 0.33vw, 1rem)', { lineHeight: '1.6' }],
+        'fluid-base': ['clamp(1rem, 0.92rem + 0.4vw, 1.18rem)', { lineHeight: '1.65' }],
+        'fluid-lg': ['clamp(1.15rem, 1.02rem + 0.6vw, 1.45rem)', { lineHeight: '1.3' }],
+        'fluid-xl': ['clamp(1.5rem, 1.25rem + 1.25vw, 2.2rem)', { lineHeight: '1.15' }],
+        'fluid-2xl': ['clamp(1.9rem, 1.5rem + 2vw, 3rem)', { lineHeight: '1.08' }],
+        'fluid-4xl': ['clamp(2.5rem, 1.75rem + 3.6vw, 4.6rem)', { lineHeight: '1' }],
       },
       keyframes: {
         shimmer: { '100%': { transform: 'translateX(100%)' } },
+        float: { '0%,100%': { transform: 'translateY(0)' }, '50%': { transform: 'translateY(-6px)' } },
       },
       animation: {
         shimmer: 'shimmer 1.4s ease-in-out infinite',
+        float: 'float 5s ease-in-out infinite',
       },
     },
   },

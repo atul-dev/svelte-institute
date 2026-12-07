@@ -84,7 +84,7 @@
         "itemOffered": {
           "@type": "Course",
           "name": "DCA (Diploma in Computer Applications)",
-          "description": "DCA is a 6-month diploma that makes you confident with the computer skills offices expect. You learn MS Office in depth, typing, internet and an introduction to accounting in Tally, and finish with a practical project and a diploma for your resume.",
+          "description": "DCA is a diploma that makes you confident with the computer skills offices expect. You learn MS Office in depth, typing, internet and an introduction to accounting in Tally, and finish with a practical project and a diploma for your resume.",
           "teaches": [
             "Computer fundamentals and Windows",
             "Typing practice in English & Hindi",
@@ -107,7 +107,7 @@
         "itemOffered": {
           "@type": "Course",
           "name": "ADCA (Advanced Diploma in Computer Applications)",
-          "description": "ADCA is the 12-month advanced diploma for students who want a wider set of job skills. It covers everything in DCA, then adds accounting with Tally Prime and GST, web pages with HTML & CSS, Photoshop and programming fundamentals, ending with a final project.",
+          "description": "ADCA is the advanced diploma for students who want a wider set of job skills. It covers everything in DCA, then adds accounting with Tally Prime and GST, web pages with HTML & CSS, Photoshop and programming fundamentals, ending with a final project.",
           "teaches": [
             "Everything in DCA: computer fundamentals, typing, MS Office and internet",
             "Tally Prime with GST: vouchers, inventory and GST invoices",

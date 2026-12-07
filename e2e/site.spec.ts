@@ -53,17 +53,16 @@ test.describe('hero', () => {
     await expect(page.getByRole('button', { name: 'Enquire / Join now' })).toBeInViewport();
   });
 
-  test('hero photo covers #home and is out of flow', async ({ page }) => {
-    const img = page.getByAltText(/^Students learning together/);
+  test('hero image loads inside #home', async ({ page }) => {
+    const img = page.locator('#home').getByAltText(/^Students learning together/);
     await expect(img).toHaveClass(/opacity-100/);
     expect(await img.evaluate((e) => (e as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
-    const pos = await img.evaluate((e) => getComputedStyle(e.parentElement!.parentElement!).position);
-    expect(pos).toBe('absolute');
-    const box = (await img.boundingBox())!;
-    const home = (await page.locator('#home').boundingBox())!;
-    expect(Math.abs(box.y - home.y)).toBeLessThan(1);
-    expect(box.width).toBeGreaterThanOrEqual(home.width - 1);
-    expect(box.height).toBeGreaterThanOrEqual(home.height - 1);
+  });
+
+  test('no batch-start badge and no durations', async ({ page }) => {
+    const text = await page.locator('body').innerText();
+    expect(text).not.toMatch(/New batch starts/i);
+    expect(text).not.toMatch(/\b\d+[- ]months?\b/i);
   });
 
   test('visible Enquire is not covered and opens the dialog', async ({ page }) => {

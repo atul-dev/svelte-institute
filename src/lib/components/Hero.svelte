@@ -1,45 +1,30 @@
 <script lang="ts">
-  import { HERO, INSTITUTE } from '$lib/data';
+  import { COURSES, HERO, INSTITUTE } from '$lib/data';
+  import Check from '$lib/icons/Check.svelte';
+  import Clock from '$lib/icons/Clock.svelte';
   import Logo from './Logo.svelte';
   import SkeletonImage from './SkeletonImage.svelte';
 
   let { onContact }: { onContact: () => void } = $props();
 </script>
 
-<section id="home" class="relative">
-  <!-- The wrapper owns the absolute positioning: the photo must stay out of the page flow -->
-  <div class="absolute inset-0">
-    <SkeletonImage
-      eager
-      src={HERO.HERO_IMG}
-      srcset={HERO.HERO_SRCSET}
-      sizes={HERO.HERO_SIZES}
-      alt="Students learning together at {INSTITUTE.name}"
-      emoji="🎓"
-      class="h-full w-full"
-    />
+<section id="home" class="relative overflow-hidden">
+  <!-- Background: dot grid + soft colour washes -->
+  <div aria-hidden="true" class="pointer-events-none absolute inset-0">
+    <div class="absolute inset-0 bg-dots [mask-image:radial-gradient(ellipse_at_top,black_30%,transparent_75%)]"></div>
+    <div class="absolute -right-32 -top-32 h-[28rem] w-[28rem] rounded-full bg-indigo-200/50 blur-3xl"></div>
+    <div class="absolute -left-24 top-1/2 h-72 w-72 rounded-full bg-amber-100/70 blur-3xl"></div>
   </div>
 
-  <!-- Phones: fade the photo into the page -->
-  <div aria-hidden="true" class="md:hidden">
-    <div class="absolute inset-0 bg-gradient-to-b from-transparent from-15% via-white/75 via-55% to-stone-50 to-90%"></div>
-    <div class="absolute inset-x-0 top-0 h-28 bg-gradient-to-b from-white/80 to-transparent"></div>
-  </div>
-  <!-- Desktop: text on the left, photo on the right -->
-  <div aria-hidden="true" class="hidden md:block">
-    <div class="absolute inset-0 bg-gradient-to-r from-stone-50 from-25% via-white/80 via-50% to-transparent"></div>
-    <div class="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-b from-transparent to-stone-50"></div>
-  </div>
-
-  <!-- Phone brand row: z-10 keeps it above the full-height content block -->
-  <div class="absolute inset-x-0 top-0 z-10 pt-safe md:hidden">
+  <!-- Phone brand row -->
+  <div class="relative z-10 pt-safe md:hidden">
     <div class="mx-auto flex max-w-md items-center justify-between px-5 py-4">
-      <Logo class="bg-white/85 shadow-sm ring-1 ring-white/60 backdrop-blur" />
+      <Logo />
       <button
         type="button"
         onclick={onContact}
         aria-haspopup="dialog"
-        class="tap-target h-11 rounded-full border border-blue-200 bg-white/80 px-4 text-fluid-xs font-bold text-blue-700 backdrop-blur transition active:scale-95"
+        class="tap-target h-11 rounded-full bg-ink px-5 text-fluid-xs font-bold text-white transition active:scale-95"
       >
         Enquire
       </button>
@@ -47,41 +32,97 @@
   </div>
 
   <div
-    class="relative mx-auto flex min-h-[100svh] max-w-md flex-col justify-end px-5 pb-14 pt-safe md:min-h-[min(88vh,760px)] md:max-w-5xl md:justify-center md:pb-20 md:pt-28"
+    class="relative mx-auto grid max-w-md gap-10 px-5 pb-16 pt-4 md:min-h-[min(92vh,820px)] md:max-w-6xl md:grid-cols-[1.05fr_0.95fr] md:items-center md:gap-12 md:pb-20 md:pt-28"
   >
-    <div class="md:max-w-xl">
+    <div>
       <p
-        class="inline-flex items-center gap-2 rounded-full bg-white/85 px-3 py-1.5 text-fluid-xs font-bold text-slate-700 shadow-sm ring-1 ring-stone-200 backdrop-blur"
+        class="inline-flex items-center gap-2 rounded-full bg-white px-3 py-1.5 text-fluid-xs font-bold text-ink shadow-sm ring-1 ring-line"
       >
-        <span class="h-2 w-2 rounded-full bg-blue-600" aria-hidden="true"></span>
-        Admissions open · New batch starts Monday
+        <span class="grid h-5 w-5 place-items-center rounded-full bg-indigo-600 text-white"><Check class="h-3 w-3" /></span>
+        Certified &amp; authorized training centre
       </p>
-      <h1 class="mt-4 text-slate-900">
-        <span class="block text-fluid-sm font-bold text-blue-700">
+
+      <h1 class="mt-6">
+        <span class="block text-fluid-sm font-bold text-indigo-700">
           Computer &amp; Digital Marketing Courses in {INSTITUTE.city}
         </span>
-        <span class="mt-2 block font-display text-fluid-3xl font-semibold">Learn calmly.<br />Grow confidently.</span>
+        <span class="mt-3 block font-display text-fluid-4xl font-extrabold tracking-tight text-ink">
+          Learn calmly.<br />Grow
+          <span class="relative whitespace-nowrap text-indigo-600"
+            >confidently.<svg
+              aria-hidden="true"
+              viewBox="0 0 300 14"
+              preserveAspectRatio="none"
+              class="absolute -bottom-1.5 left-0 h-3 w-full text-amber-400"
+              ><path d="M3 10C60 3 140 2 297 8" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" /></svg
+            ></span
+          >
+        </span>
       </h1>
-      <p class="mt-4 text-fluid-base text-slate-700">
+
+      <p class="mt-6 max-w-lg text-fluid-base text-ink-soft">
         Small-batch computer, digital marketing &amp; AI courses in {INSTITUTE.city} — patient teaching, practical
         skills, and a quiet space that helps you focus.
       </p>
-      <div class="mt-6 grid grid-cols-2 gap-3 md:mt-8 md:max-w-md">
+
+      <div class="mt-8 grid grid-cols-2 gap-3 md:max-w-md">
         <button
           type="button"
           onclick={onContact}
           aria-haspopup="dialog"
-          class="tap-target flex h-12 items-center justify-center rounded-2xl bg-blue-600 px-3 text-fluid-sm font-bold text-white shadow-lg shadow-blue-600/15 transition hover:bg-blue-700 active:scale-[0.97]"
+          class="tap-target flex h-12 items-center justify-center rounded-2xl bg-indigo-600 px-3 text-fluid-sm font-bold text-white shadow-lg shadow-indigo-600/25 transition hover:bg-indigo-700 active:scale-[0.97]"
         >
           Enquire / Join now
         </button>
         <a
           href="#courses"
-          class="tap-target flex h-12 items-center justify-center rounded-2xl border border-stone-300 bg-white/90 px-3 text-fluid-sm font-bold text-slate-800 transition hover:border-blue-300 active:scale-[0.97]"
+          class="tap-target flex h-12 items-center justify-center rounded-2xl border border-line bg-white px-3 text-fluid-sm font-bold text-ink transition hover:border-ink/30 active:scale-[0.97]"
         >
           See courses →
         </a>
       </div>
+
+      <dl class="mt-9 grid max-w-md grid-cols-3 divide-x divide-line rounded-2xl bg-white/70 py-3 ring-1 ring-line backdrop-blur">
+        <div class="px-3 text-center">
+          <dt class="text-[11px] font-semibold uppercase tracking-wider text-ink-muted">Courses</dt>
+          <dd class="font-display text-fluid-lg font-bold text-ink">{COURSES.length}</dd>
+        </div>
+        <div class="px-3 text-center">
+          <dt class="text-[11px] font-semibold uppercase tracking-wider text-ink-muted">Demo class</dt>
+          <dd class="font-display text-fluid-lg font-bold text-ink">Free</dd>
+        </div>
+        <div class="px-3 text-center">
+          <dt class="text-[11px] font-semibold uppercase tracking-wider text-ink-muted">Batches</dt>
+          <dd class="font-display text-fluid-lg font-bold text-ink">2 / day</dd>
+        </div>
+      </dl>
     </div>
+
+    <figure class="relative mx-1 md:mx-0">
+      <div aria-hidden="true" class="absolute -inset-3 rotate-2 rounded-[2.25rem] bg-indigo-600/10"></div>
+      <SkeletonImage
+        eager
+        src={HERO.HERO_IMG}
+        srcset={HERO.HERO_SRCSET}
+        sizes={HERO.HERO_SIZES}
+        alt="Students learning together at {INSTITUTE.name}"
+        emoji="🎓"
+        class="relative aspect-[4/3] rounded-[2rem] shadow-2xl shadow-indigo-950/15 ring-1 ring-black/5 md:aspect-[5/4]"
+      />
+      <div
+        class="absolute -bottom-5 left-4 flex animate-float items-center gap-3 rounded-2xl bg-white px-4 py-3 shadow-xl shadow-indigo-950/10 ring-1 ring-line"
+      >
+        <span class="grid h-9 w-9 place-items-center rounded-xl bg-amber-400 text-lg" aria-hidden="true">🎓</span>
+        <span>
+          <span class="block text-sm font-bold text-ink">Free demo class</span>
+          <span class="block text-xs text-ink-muted">Try before you join</span>
+        </span>
+      </div>
+      <div
+        class="absolute -top-4 right-4 hidden items-center gap-2 rounded-full bg-ink px-4 py-2 text-xs font-bold text-white shadow-lg sm:flex"
+      >
+        <Clock class="h-4 w-4 text-amber-300" /> Morning &amp; evening batches
+      </div>
+    </figure>
   </div>
 </section>

@@ -4,7 +4,6 @@ export type Course = {
   category: string; // filter chips are built from these, in first-seen order
   emoji: string;
   desc: string;
-  duration: string;
   schedule: string;
   img: string; // "/images/courses/<id>.webp"
   level: string;

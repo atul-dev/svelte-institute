@@ -1,16 +1,13 @@
 <script lang="ts">
   import { INSTITUTE } from '$lib/data';
-  let { class: klass = '' }: { class?: string } = $props();
+  import LogoMark from './LogoMark.svelte';
+  let { class: klass = '', dark = false }: { class?: string; dark?: boolean } = $props();
 </script>
 
-<!-- The monogram letter is drawn with CSS (data-initial) so the link's visible text,
-     "Digitrum.", stays inside its accessible name (axe: label-content-name-mismatch). -->
-<a href="#home" aria-label={INSTITUTE.name} class="flex h-12 items-center gap-2.5 rounded-full pl-1.5 pr-5 {klass}"
-  ><span
+<a href="#home" aria-label={INSTITUTE.name} class="group flex h-12 items-center gap-2.5 rounded-full {klass}"
+  ><LogoMark class="h-10 w-10 shrink-0 transition-transform duration-300 group-hover:-rotate-6" /><span
     aria-hidden="true"
-    data-initial={INSTITUTE.shortName.charAt(0)}
-    class="grid h-9 w-9 place-items-center rounded-full bg-gradient-to-br from-blue-500 to-blue-700 font-display text-lg font-bold text-white shadow-md shadow-blue-600/30 before:content-[attr(data-initial)]"
-  ></span><span aria-hidden="true" class="font-display text-[1.4rem] font-bold tracking-tight text-slate-900"
-    >{INSTITUTE.shortName}<span class="text-blue-600">.</span></span
+    class="font-display text-[1.5rem] font-extrabold tracking-tight {dark ? 'text-white' : 'text-ink'}"
+    >{INSTITUTE.shortName}<span class="text-amber-500">.</span></span
   ></a
 >

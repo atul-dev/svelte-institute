@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { asset, assetSrcset } from '$lib/paths';
   let {
     src,
     srcset = undefined,
@@ -34,23 +35,23 @@
   });
 </script>
 
-<div class="relative overflow-hidden bg-stone-200/70 {klass}">
+<div class="relative overflow-hidden bg-indigo-50 {klass}">
   {#if !loaded && !failed}
-    <div class="absolute inset-0 overflow-hidden bg-stone-200" aria-hidden="true">
+    <div class="absolute inset-0 overflow-hidden bg-indigo-50" aria-hidden="true">
       <div class="absolute inset-0 -translate-x-full animate-shimmer bg-gradient-to-r from-transparent via-white/70 to-transparent"></div>
       <span class="absolute inset-0 grid place-items-center text-fluid-lg opacity-60">{emoji}</span>
     </div>
   {/if}
 
   {#if failed}
-    <div class="absolute inset-0 grid place-items-center bg-gradient-to-br from-stone-100 to-stone-200 text-4xl">
+    <div class="absolute inset-0 grid place-items-center bg-gradient-to-br from-indigo-50 to-amber-50 text-4xl">
       <span aria-hidden="true">{emoji}</span>
     </div>
   {:else}
     <img
       bind:this={img}
-      {src}
-      {srcset}
+      src={asset(src)}
+      srcset={srcset ? assetSrcset(srcset) : undefined}
       {sizes}
       {alt}
       loading={eager ? 'eager' : 'lazy'}
@@ -60,7 +61,7 @@
       onerror={() => (failed = true)}
       class="h-full w-full object-cover {eager
         ? 'opacity-100'
-        : `transition-opacity duration-700 ease-out ${loaded ? 'opacity-100' : 'opacity-0'}`} {imgClass}"
+        : `transition-[opacity,transform] duration-700 ease-out ${loaded ? 'opacity-100' : 'opacity-0'}`} {imgClass}"
     />
   {/if}
 </div>

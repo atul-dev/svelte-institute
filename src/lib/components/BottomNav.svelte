@@ -20,7 +20,7 @@
 
 <nav
   aria-label="Primary"
-  class="fixed inset-x-0 bottom-0 z-40 border-t border-stone-200 bg-white/90 pb-safe backdrop-blur-lg md:hidden"
+  class="fixed inset-x-0 bottom-0 z-40 border-t border-line bg-white/90 pb-safe backdrop-blur-lg md:hidden"
 >
   <div class="mx-auto grid max-w-md grid-cols-4">
     {#each items as { id, label, Icon } (id)}
@@ -34,9 +34,9 @@
         onclick={() => (isContact ? onContact() : onNavigate(id))}
         class="relative flex min-h-[56px] flex-col items-center justify-center gap-1 transition active:scale-95"
       >
-        <span class="absolute top-1.5 h-1 w-8 rounded-full {active ? 'bg-blue-600' : 'bg-transparent'}" aria-hidden="true"></span>
-        <Icon class="h-6 w-6 {active ? 'text-blue-600' : 'text-stone-400'}" />
-        <span class="text-[11px] font-bold {active ? 'text-blue-600' : 'text-stone-500'}">{label}</span>
+        <span class="absolute top-1.5 h-1 w-8 rounded-full {active ? 'bg-indigo-600' : 'bg-transparent'}" aria-hidden="true"></span>
+        <Icon class="h-6 w-6 {active ? 'text-indigo-600' : 'text-slate-400'}" />
+        <span class="text-[11px] font-bold {active ? 'text-indigo-600' : 'text-ink-muted'}">{label}</span>
       </button>
     {/each}
   </div>

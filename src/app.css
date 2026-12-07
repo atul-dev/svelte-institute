@@ -8,7 +8,7 @@
     -webkit-tap-highlight-color: transparent;
   }
   body {
-    @apply bg-stone-50 font-sans text-slate-700 antialiased;
+    @apply bg-paper font-sans text-ink-soft antialiased;
   }
   /* Keep headings clear of the fixed desktop bar when jumping to a section */
   @media (min-width: 768px) {
@@ -20,11 +20,23 @@
     }
   }
   ::selection {
-    @apply bg-blue-100 text-blue-900;
+    @apply bg-indigo-100 text-indigo-900;
   }
   :focus-visible {
-    outline: 2px solid theme('colors.blue.500');
+    outline: 2px solid theme('colors.indigo.500');
     outline-offset: 2px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
   }
 }
 
@@ -38,5 +50,14 @@
   }
   .pt-safe {
     padding-top: env(safe-area-inset-top);
+  }
+  /* Subtle dot grid, the "pixel" texture of the brand */
+  .bg-dots {
+    background-image: radial-gradient(rgb(14 21 48 / 0.09) 1px, transparent 1px);
+    background-size: 22px 22px;
+  }
+  .bg-dots-light {
+    background-image: radial-gradient(rgb(255 255 255 / 0.08) 1px, transparent 1px);
+    background-size: 22px 22px;
   }
 }

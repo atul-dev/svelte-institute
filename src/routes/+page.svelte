@@ -50,7 +50,7 @@
 
 <Seo />
 
-<div class="min-h-screen bg-stone-50">
+<div class="min-h-screen bg-paper">
   <TopNav {activeId} onContact={() => openContact()} onDetails={openDetails} />
   <main>
     <Hero onContact={() => openContact()} />

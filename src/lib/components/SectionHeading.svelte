@@ -1,13 +1,20 @@
 <script lang="ts">
-  let { eyebrow, title, subtitle }: { eyebrow?: string; title: string; subtitle?: string } = $props();
+  let {
+    eyebrow,
+    title,
+    subtitle,
+    class: klass = 'mb-8',
+  }: { eyebrow?: string; title: string; subtitle?: string; class?: string } = $props();
 </script>
 
-<div class="mb-6 space-y-2">
+<div class="space-y-3 {klass}">
   {#if eyebrow}
-    <p class="text-fluid-xs font-bold uppercase tracking-[0.2em] text-blue-600">{eyebrow}</p>
+    <p class="flex items-center gap-2 text-fluid-xs font-bold uppercase tracking-[0.18em] text-indigo-700">
+      <span class="h-2 w-2 rounded-[3px] bg-amber-400" aria-hidden="true"></span>{eyebrow}
+    </p>
   {/if}
-  <h2 class="font-display text-fluid-xl font-semibold text-slate-900">{title}</h2>
+  <h2 class="font-display text-fluid-2xl font-bold tracking-tight text-ink">{title}</h2>
   {#if subtitle}
-    <p class="text-fluid-sm text-stone-500">{subtitle}</p>
+    <p class="max-w-xl text-fluid-sm text-ink-muted">{subtitle}</p>
   {/if}
 </div>

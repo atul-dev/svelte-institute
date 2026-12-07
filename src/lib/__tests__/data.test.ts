@@ -35,7 +35,7 @@ describe('courses', () => {
     expect(new Set(COURSES.map((c) => c.id)).size).toBe(COURSES.length);
     expect(new Set(COURSES.map((c) => c.title)).size).toBe(COURSES.length);
     for (const c of COURSES) {
-      for (const k of ['id', 'title', 'category', 'emoji', 'desc', 'duration', 'schedule', 'img'] as const) {
+      for (const k of ['id', 'title', 'category', 'emoji', 'desc', 'schedule', 'img'] as const) {
         expect(typeof c[k]).toBe('string');
         expect(c[k].length).toBeGreaterThan(0);
       }
