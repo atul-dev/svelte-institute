@@ -33,7 +33,13 @@ test.describe('page basics', () => {
     });
     page.on('response', (r) => r.url().startsWith(baseURL!) && r.status() >= 400 && broken.push(`${r.status()} ${r.url()}`));
     await page.reload();
-    await page.mouse.wheel(0, 10_000);
+    // scroll through the page so lazy images load (mouse.wheel is unsupported on mobile WebKit)
+    await page.evaluate(async () => {
+      for (let y = 0; y < document.body.scrollHeight; y += 500) {
+        window.scrollTo(0, y);
+        await new Promise((r) => setTimeout(r, 50));
+      }
+    });
     await page.waitForLoadState('networkidle');
     const imgs = await page.locator('img').evaluateAll((els) => els.map((e) => (e as HTMLImageElement).currentSrc || (e as HTMLImageElement).src));
     for (const src of imgs) expect(new URL(src).origin).toBe(new URL(baseURL!).origin);
