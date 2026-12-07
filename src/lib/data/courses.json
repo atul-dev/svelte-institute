@@ -1,0 +1,369 @@
+[
+  {
+    "id": "computer-basic-to-advance",
+    "title": "Computer Basic to Advance",
+    "category": "Computer",
+    "emoji": "💻",
+    "desc": "From computer fundamentals, typing & internet to MS Office, Excel and everyday advanced skills.",
+    "duration": "3 months",
+    "schedule": "Morning & evening batches",
+    "img": "/images/courses/computer-basic-to-advance.webp",
+    "level": "Beginner — no experience needed",
+    "overview": "Start from switching on a computer and finish confident with the tools every office, college and home uses. Every class is hands-on: you practise on your own computer while the teacher guides you step by step.",
+    "syllabus": [
+      "Computer fundamentals: hardware, software, files & folders",
+      "Windows: settings, shortcuts and keeping your PC healthy",
+      "Typing practice in English & Hindi for speed and accuracy",
+      "MS Word: letters, resumes, tables & printing",
+      "MS Excel: formulas, charts, sorting & basic reports",
+      "MS PowerPoint: clean, simple presentations",
+      "Internet & email: Gmail, Google Drive, online forms and safe browsing",
+      "Digital payments, DigiLocker and staying safe from online fraud",
+      "Advanced: Google Sheets & Docs, shortcuts and AI helpers for daily work"
+    ],
+    "suitableFor": [
+      "Complete beginners of any age",
+      "Students after 10th or 12th",
+      "Homemakers and job seekers who need computer skills",
+      "Shop owners and working professionals"
+    ],
+    "outcomes": [
+      "Use a computer and the internet confidently on your own",
+      "Make documents, spreadsheets and presentations for work or college",
+      "Strong base for DCA, Tally, digital marketing or programming"
+    ]
+  },
+  {
+    "id": "ccc",
+    "title": "CCC (Course on Computer Concepts)",
+    "category": "Computer",
+    "emoji": "📝",
+    "desc": "NIELIT CCC exam preparation — computer basics, internet and digital payments, with mock tests.",
+    "duration": "3 months",
+    "schedule": "Morning & evening batches",
+    "img": "/images/courses/ccc.webp",
+    "level": "Beginner — no experience needed",
+    "overview": "CCC (Course on Computer Concepts) is the computer literacy exam conducted by NIELIT, and many government jobs ask for it. We cover the full CCC syllabus hands-on and practise with mock tests in the real exam format, so you walk into the exam prepared.",
+    "syllabus": [
+      "Introduction to computers: hardware, software and memory",
+      "Operating system: Windows, files, folders and settings",
+      "Word processing: creating and formatting documents",
+      "Spreadsheets: formulas, functions and charts",
+      "Presentations: slides, designs and slide shows",
+      "Internet, World Wide Web and email",
+      "Digital financial services: UPI, net banking and e-governance services",
+      "Cyber security basics and safe use of the internet",
+      "Mock tests in the real format: 100 objective questions in 90 minutes"
+    ],
+    "suitableFor": [
+      "Candidates for government jobs that ask for a CCC certificate",
+      "Students after 10th or 12th",
+      "Anyone who wants a recognised basic computer qualification"
+    ],
+    "outcomes": [
+      "Ready to sit the NIELIT CCC exam",
+      "Confident with everyday computer, internet and digital payment tasks",
+      "A strong base for DCA or ADCA"
+    ]
+  },
+  {
+    "id": "dca",
+    "title": "DCA (Diploma in Computer Applications)",
+    "category": "Computer",
+    "emoji": "🎓",
+    "desc": "A 6-month computer diploma: MS Office, internet, typing and Tally basics, with a certificate.",
+    "duration": "6 months",
+    "schedule": "Morning & evening batches",
+    "img": "/images/courses/dca.webp",
+    "level": "Beginner to intermediate",
+    "overview": "DCA is a 6-month diploma that makes you confident with the computer skills offices expect. You learn MS Office in depth, typing, internet and an introduction to accounting in Tally, and finish with a practical project and a diploma for your resume.",
+    "syllabus": [
+      "Computer fundamentals and Windows",
+      "Typing practice in English & Hindi",
+      "MS Word: letters, reports, tables and mail merge",
+      "MS Excel: formulas, functions, charts and data handling",
+      "MS PowerPoint: professional presentations",
+      "MS Access: basic database concepts",
+      "Internet, email and online services",
+      "Introduction to Tally Prime",
+      "Practical project"
+    ],
+    "suitableFor": [
+      "Students after 10th or 12th who want a computer diploma",
+      "Graduates who want a computer qualification on their resume",
+      "Job seekers aiming for office and data entry roles"
+    ],
+    "outcomes": [
+      "A diploma you can add to job applications",
+      "Confident with MS Office for office work",
+      "Job-ready for data entry, computer operator and office assistant roles"
+    ]
+  },
+  {
+    "id": "adca",
+    "title": "ADCA (Advanced Diploma in Computer Applications)",
+    "category": "Computer",
+    "emoji": "🏅",
+    "desc": "A 12-month advanced diploma: everything in DCA plus Tally with GST, web design, Photoshop and programming basics.",
+    "duration": "12 months",
+    "schedule": "Morning & evening batches",
+    "img": "/images/courses/adca.webp",
+    "level": "Beginner to intermediate",
+    "overview": "ADCA is the 12-month advanced diploma for students who want a wider set of job skills. It covers everything in DCA, then adds accounting with Tally Prime and GST, web pages with HTML & CSS, Photoshop and programming fundamentals, ending with a final project.",
+    "syllabus": [
+      "Everything in DCA: computer fundamentals, typing, MS Office and internet",
+      "Tally Prime with GST: vouchers, inventory and GST invoices",
+      "HTML & CSS: build and style simple web pages",
+      "Photoshop basics: photo editing, banners and social media posts",
+      "Programming fundamentals: logic, flowcharts and a first language",
+      "Database concepts",
+      "Final project and viva preparation"
+    ],
+    "suitableFor": [
+      "Students after 10th or 12th who want a full-year computer diploma",
+      "Graduates who want broad, job-ready computer skills",
+      "Anyone aiming for office, accounts or design support roles"
+    ],
+    "outcomes": [
+      "An advanced diploma for your resume",
+      "Skills for office, accounting and basic design work",
+      "Job-ready for computer operator, accounts assistant and DTP roles"
+    ]
+  },
+  {
+    "id": "digital-marketing",
+    "title": "Digital Marketing",
+    "category": "Digital & AI",
+    "emoji": "📈",
+    "desc": "SEO, social media, Google Ads & content marketing — with live campaigns on real accounts.",
+    "duration": "3 months",
+    "schedule": "Morning & evening batches",
+    "img": "/images/courses/digital-marketing.webp",
+    "level": "Beginner — basic computer use is enough",
+    "overview": "Learn how businesses find customers online, then do it yourself. You build and run real campaigns, track the results and finish with a portfolio you can show employers or clients.",
+    "syllabus": [
+      "Digital marketing fundamentals and how customers search and buy online",
+      "Website basics: build a WordPress site without coding",
+      "SEO: keyword research, on-page SEO, technical SEO and local SEO",
+      "Google Business Profile: rank in Google Maps for local searches",
+      "Social media marketing: Instagram, Facebook, YouTube and LinkedIn",
+      "Meta Ads and Google Ads: targeting, budgets and campaign setup",
+      "Content marketing, Canva design and short-form video",
+      "Email & WhatsApp marketing",
+      "Google Analytics 4 and reporting results",
+      "AI tools for content, ads and research",
+      "Freelancing: finding clients and pricing your work"
+    ],
+    "suitableFor": [
+      "Students and graduates who want a career in marketing",
+      "Business owners who want more customers online",
+      "Freelancers and content creators"
+    ],
+    "outcomes": [
+      "Run SEO, social media and ad campaigns on your own",
+      "A portfolio of live projects",
+      "Ready for roles like digital marketing executive, SEO executive or social media manager, or freelancing"
+    ]
+  },
+  {
+    "id": "ai-tools-prompt-engineering",
+    "title": "AI Tools & Prompt Engineering",
+    "category": "Digital & AI",
+    "emoji": "🤖",
+    "desc": "Use ChatGPT and other AI tools for study, work and business, and learn to write prompts that get results.",
+    "duration": "2 months",
+    "schedule": "Morning & evening batches",
+    "img": "/images/courses/ai-tools-prompt-engineering.webp",
+    "level": "Beginner — basic computer use is enough",
+    "overview": "AI is changing how every job is done. This practical course teaches you to use the leading AI assistants and tools well, so you work faster and better, and to check their answers instead of trusting them blindly.",
+    "syllabus": [
+      "How AI chatbots work, what they are good at and where they go wrong",
+      "Using ChatGPT, Gemini, Claude and Copilot",
+      "Prompt engineering: roles, context, examples and step-by-step instructions",
+      "AI for writing: emails, reports, resumes and social media posts",
+      "AI for Excel and data: formulas, summaries and charts",
+      "AI image, presentation and video tools",
+      "AI for study and research, and checking facts",
+      "Automating everyday tasks with AI",
+      "Safe and responsible use: privacy, copyright and misinformation",
+      "Final project: an AI workflow for your own study, job or business"
+    ],
+    "suitableFor": [
+      "Students, teachers and working professionals",
+      "Business owners and freelancers",
+      "Anyone curious about AI — no coding needed"
+    ],
+    "outcomes": [
+      "Get reliable, useful results from AI tools",
+      "Save hours every week on writing, research and office work",
+      "Show AI skills that employers now look for"
+    ]
+  },
+  {
+    "id": "power-bi-data-analytics",
+    "title": "Power BI & Data Analytics",
+    "category": "Digital & AI",
+    "emoji": "📊",
+    "desc": "Clean data in Excel, build Power BI dashboards and turn numbers into clear reports.",
+    "duration": "3 months",
+    "schedule": "Morning & evening batches",
+    "img": "/images/courses/power-bi-data-analytics.webp",
+    "level": "Intermediate — comfortable with basic Excel",
+    "overview": "Companies collect lots of data but need people who can make sense of it. Learn to clean data, analyse it and present it in interactive dashboards using Excel and Microsoft Power BI, working with real business datasets.",
+    "syllabus": [
+      "Advanced Excel: lookups (VLOOKUP/XLOOKUP), pivot tables and data cleaning",
+      "Data analytics basics: asking the right questions of data",
+      "Power BI Desktop: connecting to Excel, CSV and other data sources",
+      "Power Query: cleaning and transforming data",
+      "Data modelling and relationships",
+      "DAX: calculated columns and measures",
+      "Charts, visuals and interactive dashboards",
+      "Publishing and sharing reports in Power BI Service",
+      "SQL basics for analysts",
+      "Capstone project: a complete sales or HR dashboard"
+    ],
+    "suitableFor": [
+      "Graduates and B.Com, BBA or BCA students",
+      "Working professionals in accounts, sales, HR or operations",
+      "Anyone aiming for a data analyst role"
+    ],
+    "outcomes": [
+      "Build professional Power BI dashboards from raw data",
+      "A portfolio project to show in interviews",
+      "Ready for roles like data analyst, MIS executive or business analyst"
+    ]
+  },
+  {
+    "id": "tally-prime-gst",
+    "title": "Tally Prime with GST",
+    "category": "Accounting",
+    "emoji": "🧾",
+    "desc": "Tally Prime, GST, billing & inventory — get job-ready for accounting roles.",
+    "duration": "3 months",
+    "schedule": "Morning & evening batches",
+    "img": "/images/courses/tally-prime-gst.webp",
+    "level": "Beginner — no accounting background needed",
+    "overview": "Tally Prime is the accounting software used by most small and medium businesses in India. Learn accounting from the basics, then do real bookkeeping, GST billing and returns in Tally, just as you would in an office.",
+    "syllabus": [
+      "Accounting basics: golden rules, journal, ledger and trial balance",
+      "Tally Prime setup: company creation, ledgers and groups",
+      "Voucher entry: sales, purchase, payment, receipt and contra",
+      "Inventory: stock items, godowns and batches",
+      "GST: registration, tax rates, GST invoices and e-way bills",
+      "GST returns: GSTR-1 and GSTR-3B",
+      "TDS basics",
+      "Payroll: employees, salary and attendance",
+      "Bank reconciliation",
+      "Reports: balance sheet, profit & loss and stock summary"
+    ],
+    "suitableFor": [
+      "Commerce students (12th, B.Com, M.Com)",
+      "Job seekers aiming for accounting roles",
+      "Shop and business owners who want to manage their own accounts"
+    ],
+    "outcomes": [
+      "Maintain complete books of accounts in Tally Prime",
+      "Make GST bills and prepare GST returns",
+      "Job-ready for accountant, accounts assistant and billing executive roles"
+    ]
+  },
+  {
+    "id": "python",
+    "title": "Python Programming",
+    "category": "Programming",
+    "emoji": "🐍",
+    "desc": "The easiest first language — logic, functions, OOP and projects, with a path to data and AI.",
+    "duration": "3 months",
+    "schedule": "Morning & evening batches",
+    "img": "/images/courses/python.webp",
+    "level": "Beginner — no coding experience needed",
+    "overview": "Python is the best first programming language: simple to read, and used everywhere from automation to data analysis and AI. You start from zero, build strong problem-solving skills and finish with projects you can show.",
+    "syllabus": [
+      "Programming logic, flowcharts and problem solving",
+      "Variables, data types and operators",
+      "Conditions, loops and functions",
+      "Lists, tuples, dictionaries and strings",
+      "Object-oriented programming: classes, objects and inheritance",
+      "File handling and exception handling",
+      "Modules and libraries, and automating everyday tasks",
+      "Introduction to data analysis with pandas",
+      "Mini projects and interview / exam questions"
+    ],
+    "suitableFor": [
+      "Complete beginners to coding",
+      "School students (Class 11–12 computer science uses Python)",
+      "BCA, B.Tech and MCA students, and anyone heading towards data or AI"
+    ],
+    "outcomes": [
+      "Write and debug Python programs on your own",
+      "Automate small tasks and work with data",
+      "Projects you can put on GitHub and your resume"
+    ]
+  },
+  {
+    "id": "java",
+    "title": "Java Programming",
+    "category": "Programming",
+    "emoji": "☕",
+    "desc": "Core Java from scratch — OOP, collections and projects for college exams and placements.",
+    "duration": "3 months",
+    "schedule": "Morning & evening batches",
+    "img": "/images/courses/java.webp",
+    "level": "Beginner — no coding experience needed",
+    "overview": "Java is widely used in companies, Android apps and campus placements. This course teaches core Java from the basics, with a strong focus on object-oriented programming and the practice you need for exams and interviews.",
+    "syllabus": [
+      "Programming logic and how Java programs run (JDK, JVM)",
+      "Variables, data types and operators",
+      "Conditions, loops and methods",
+      "Arrays and strings",
+      "Object-oriented programming: classes, objects, inheritance, polymorphism and interfaces",
+      "Exception handling and file handling",
+      "Collections framework: ArrayList, HashMap and more",
+      "Introduction to GUI and database connectivity (JDBC)",
+      "Mini projects and interview / exam questions"
+    ],
+    "suitableFor": [
+      "BCA, B.Tech and MCA students",
+      "Students preparing for campus placements",
+      "Anyone who wants a career in software development"
+    ],
+    "outcomes": [
+      "Write object-oriented Java programs on your own",
+      "Ready for college exams and placement coding rounds",
+      "Projects you can put on GitHub and your resume"
+    ]
+  },
+  {
+    "id": "cpp",
+    "title": "C++ Programming",
+    "category": "Programming",
+    "emoji": "⚙️",
+    "desc": "C++ from the basics — pointers, OOP and the STL for school, college and competitive coding.",
+    "duration": "3 months",
+    "schedule": "Morning & evening batches",
+    "img": "/images/courses/cpp.webp",
+    "level": "Beginner — no coding experience needed",
+    "overview": "C++ teaches you how programs really work, which makes every other language easier later. It is part of many school and college syllabuses and is popular for competitive programming. You learn step by step with plenty of practice problems.",
+    "syllabus": [
+      "Programming logic, flowcharts and problem solving",
+      "Variables, data types and operators",
+      "Conditions, loops and functions",
+      "Arrays and strings",
+      "Pointers and memory",
+      "Object-oriented programming: classes, objects, inheritance and polymorphism",
+      "File handling",
+      "The Standard Template Library (STL): vectors, maps and algorithms",
+      "Practice problems and mini projects"
+    ],
+    "suitableFor": [
+      "School students with C++ in their syllabus",
+      "B.Tech, BCA and diploma students",
+      "Anyone interested in competitive programming"
+    ],
+    "outcomes": [
+      "Solve programming problems in C++ on your own",
+      "Strong base for data structures, college exams and coding contests",
+      "Easier start with any other language later"
+    ]
+  }
+]

@@ -1,0 +1,294 @@
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "EducationalOrganization",
+    "LocalBusiness"
+  ],
+  "@id": "https://www.digitrum.in/#organization",
+  "name": "Digitrum Computer & Digital Marketing Academy",
+  "description": "Computer, digital marketing & AI courses in Dehradun",
+  "url": "https://www.digitrum.in/",
+  "image": "https://www.digitrum.in/images/og.jpg",
+  "logo": "https://www.digitrum.in/apple-touch-icon.png",
+  "telephone": "+918744075807",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "New Canal Rd, Mothrowala",
+    "addressLocality": "Dehradun",
+    "addressRegion": "Uttarakhand",
+    "postalCode": "248121",
+    "addressCountry": "IN"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 30.26291324252495,
+    "longitude": 78.03208698285647
+  },
+  "hasMap": "https://maps.app.goo.gl/V761MXcAqGggqsF59",
+  "areaServed": "Dehradun",
+  "sameAs": [
+    "https://instagram.com/Digitrum.institute"
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Courses",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Course",
+          "name": "Computer Basic to Advance",
+          "description": "Start from switching on a computer and finish confident with the tools every office, college and home uses. Every class is hands-on: you practise on your own computer while the teacher guides you step by step.",
+          "teaches": [
+            "Computer fundamentals: hardware, software, files & folders",
+            "Windows: settings, shortcuts and keeping your PC healthy",
+            "Typing practice in English & Hindi for speed and accuracy",
+            "MS Word: letters, resumes, tables & printing",
+            "MS Excel: formulas, charts, sorting & basic reports",
+            "MS PowerPoint: clean, simple presentations",
+            "Internet & email: Gmail, Google Drive, online forms and safe browsing",
+            "Digital payments, DigiLocker and staying safe from online fraud",
+            "Advanced: Google Sheets & Docs, shortcuts and AI helpers for daily work"
+          ],
+          "educationalLevel": "Beginner — no experience needed",
+          "provider": {
+            "@id": "https://www.digitrum.in/#organization"
+          }
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Course",
+          "name": "CCC (Course on Computer Concepts)",
+          "description": "CCC (Course on Computer Concepts) is the computer literacy exam conducted by NIELIT, and many government jobs ask for it. We cover the full CCC syllabus hands-on and practise with mock tests in the real exam format, so you walk into the exam prepared.",
+          "teaches": [
+            "Introduction to computers: hardware, software and memory",
+            "Operating system: Windows, files, folders and settings",
+            "Word processing: creating and formatting documents",
+            "Spreadsheets: formulas, functions and charts",
+            "Presentations: slides, designs and slide shows",
+            "Internet, World Wide Web and email",
+            "Digital financial services: UPI, net banking and e-governance services",
+            "Cyber security basics and safe use of the internet",
+            "Mock tests in the real format: 100 objective questions in 90 minutes"
+          ],
+          "educationalLevel": "Beginner — no experience needed",
+          "provider": {
+            "@id": "https://www.digitrum.in/#organization"
+          }
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Course",
+          "name": "DCA (Diploma in Computer Applications)",
+          "description": "DCA is a 6-month diploma that makes you confident with the computer skills offices expect. You learn MS Office in depth, typing, internet and an introduction to accounting in Tally, and finish with a practical project and a diploma for your resume.",
+          "teaches": [
+            "Computer fundamentals and Windows",
+            "Typing practice in English & Hindi",
+            "MS Word: letters, reports, tables and mail merge",
+            "MS Excel: formulas, functions, charts and data handling",
+            "MS PowerPoint: professional presentations",
+            "MS Access: basic database concepts",
+            "Internet, email and online services",
+            "Introduction to Tally Prime",
+            "Practical project"
+          ],
+          "educationalLevel": "Beginner to intermediate",
+          "provider": {
+            "@id": "https://www.digitrum.in/#organization"
+          }
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Course",
+          "name": "ADCA (Advanced Diploma in Computer Applications)",
+          "description": "ADCA is the 12-month advanced diploma for students who want a wider set of job skills. It covers everything in DCA, then adds accounting with Tally Prime and GST, web pages with HTML & CSS, Photoshop and programming fundamentals, ending with a final project.",
+          "teaches": [
+            "Everything in DCA: computer fundamentals, typing, MS Office and internet",
+            "Tally Prime with GST: vouchers, inventory and GST invoices",
+            "HTML & CSS: build and style simple web pages",
+            "Photoshop basics: photo editing, banners and social media posts",
+            "Programming fundamentals: logic, flowcharts and a first language",
+            "Database concepts",
+            "Final project and viva preparation"
+          ],
+          "educationalLevel": "Beginner to intermediate",
+          "provider": {
+            "@id": "https://www.digitrum.in/#organization"
+          }
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Course",
+          "name": "Digital Marketing",
+          "description": "Learn how businesses find customers online, then do it yourself. You build and run real campaigns, track the results and finish with a portfolio you can show employers or clients.",
+          "teaches": [
+            "Digital marketing fundamentals and how customers search and buy online",
+            "Website basics: build a WordPress site without coding",
+            "SEO: keyword research, on-page SEO, technical SEO and local SEO",
+            "Google Business Profile: rank in Google Maps for local searches",
+            "Social media marketing: Instagram, Facebook, YouTube and LinkedIn",
+            "Meta Ads and Google Ads: targeting, budgets and campaign setup",
+            "Content marketing, Canva design and short-form video",
+            "Email & WhatsApp marketing",
+            "Google Analytics 4 and reporting results",
+            "AI tools for content, ads and research",
+            "Freelancing: finding clients and pricing your work"
+          ],
+          "educationalLevel": "Beginner — basic computer use is enough",
+          "provider": {
+            "@id": "https://www.digitrum.in/#organization"
+          }
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Course",
+          "name": "AI Tools & Prompt Engineering",
+          "description": "AI is changing how every job is done. This practical course teaches you to use the leading AI assistants and tools well, so you work faster and better, and to check their answers instead of trusting them blindly.",
+          "teaches": [
+            "How AI chatbots work, what they are good at and where they go wrong",
+            "Using ChatGPT, Gemini, Claude and Copilot",
+            "Prompt engineering: roles, context, examples and step-by-step instructions",
+            "AI for writing: emails, reports, resumes and social media posts",
+            "AI for Excel and data: formulas, summaries and charts",
+            "AI image, presentation and video tools",
+            "AI for study and research, and checking facts",
+            "Automating everyday tasks with AI",
+            "Safe and responsible use: privacy, copyright and misinformation",
+            "Final project: an AI workflow for your own study, job or business"
+          ],
+          "educationalLevel": "Beginner — basic computer use is enough",
+          "provider": {
+            "@id": "https://www.digitrum.in/#organization"
+          }
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Course",
+          "name": "Power BI & Data Analytics",
+          "description": "Companies collect lots of data but need people who can make sense of it. Learn to clean data, analyse it and present it in interactive dashboards using Excel and Microsoft Power BI, working with real business datasets.",
+          "teaches": [
+            "Advanced Excel: lookups (VLOOKUP/XLOOKUP), pivot tables and data cleaning",
+            "Data analytics basics: asking the right questions of data",
+            "Power BI Desktop: connecting to Excel, CSV and other data sources",
+            "Power Query: cleaning and transforming data",
+            "Data modelling and relationships",
+            "DAX: calculated columns and measures",
+            "Charts, visuals and interactive dashboards",
+            "Publishing and sharing reports in Power BI Service",
+            "SQL basics for analysts",
+            "Capstone project: a complete sales or HR dashboard"
+          ],
+          "educationalLevel": "Intermediate — comfortable with basic Excel",
+          "provider": {
+            "@id": "https://www.digitrum.in/#organization"
+          }
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Course",
+          "name": "Tally Prime with GST",
+          "description": "Tally Prime is the accounting software used by most small and medium businesses in India. Learn accounting from the basics, then do real bookkeeping, GST billing and returns in Tally, just as you would in an office.",
+          "teaches": [
+            "Accounting basics: golden rules, journal, ledger and trial balance",
+            "Tally Prime setup: company creation, ledgers and groups",
+            "Voucher entry: sales, purchase, payment, receipt and contra",
+            "Inventory: stock items, godowns and batches",
+            "GST: registration, tax rates, GST invoices and e-way bills",
+            "GST returns: GSTR-1 and GSTR-3B",
+            "TDS basics",
+            "Payroll: employees, salary and attendance",
+            "Bank reconciliation",
+            "Reports: balance sheet, profit & loss and stock summary"
+          ],
+          "educationalLevel": "Beginner — no accounting background needed",
+          "provider": {
+            "@id": "https://www.digitrum.in/#organization"
+          }
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Course",
+          "name": "Python Programming",
+          "description": "Python is the best first programming language: simple to read, and used everywhere from automation to data analysis and AI. You start from zero, build strong problem-solving skills and finish with projects you can show.",
+          "teaches": [
+            "Programming logic, flowcharts and problem solving",
+            "Variables, data types and operators",
+            "Conditions, loops and functions",
+            "Lists, tuples, dictionaries and strings",
+            "Object-oriented programming: classes, objects and inheritance",
+            "File handling and exception handling",
+            "Modules and libraries, and automating everyday tasks",
+            "Introduction to data analysis with pandas",
+            "Mini projects and interview / exam questions"
+          ],
+          "educationalLevel": "Beginner — no coding experience needed",
+          "provider": {
+            "@id": "https://www.digitrum.in/#organization"
+          }
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Course",
+          "name": "Java Programming",
+          "description": "Java is widely used in companies, Android apps and campus placements. This course teaches core Java from the basics, with a strong focus on object-oriented programming and the practice you need for exams and interviews.",
+          "teaches": [
+            "Programming logic and how Java programs run (JDK, JVM)",
+            "Variables, data types and operators",
+            "Conditions, loops and methods",
+            "Arrays and strings",
+            "Object-oriented programming: classes, objects, inheritance, polymorphism and interfaces",
+            "Exception handling and file handling",
+            "Collections framework: ArrayList, HashMap and more",
+            "Introduction to GUI and database connectivity (JDBC)",
+            "Mini projects and interview / exam questions"
+          ],
+          "educationalLevel": "Beginner — no coding experience needed",
+          "provider": {
+            "@id": "https://www.digitrum.in/#organization"
+          }
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Course",
+          "name": "C++ Programming",
+          "description": "C++ teaches you how programs really work, which makes every other language easier later. It is part of many school and college syllabuses and is popular for competitive programming. You learn step by step with plenty of practice problems.",
+          "teaches": [
+            "Programming logic, flowcharts and problem solving",
+            "Variables, data types and operators",
+            "Conditions, loops and functions",
+            "Arrays and strings",
+            "Pointers and memory",
+            "Object-oriented programming: classes, objects, inheritance and polymorphism",
+            "File handling",
+            "The Standard Template Library (STL): vectors, maps and algorithms",
+            "Practice problems and mini projects"
+          ],
+          "educationalLevel": "Beginner — no coding experience needed",
+          "provider": {
+            "@id": "https://www.digitrum.in/#organization"
+          }
+        }
+      }
+    ]
+  }
+}

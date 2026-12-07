@@ -1,0 +1,24 @@
+{
+  "name": "Digitrum Computer & Digital Marketing Academy",
+  "shortName": "Digitrum",
+  "tagline": "Computer, digital marketing & AI courses in Dehradun",
+  "city": "Dehradun",
+  "website": "https://www.digitrum.in",
+  "phoneDisplay": "+91 87440 75807",
+  "phoneE164": "+918744075807",
+  "whatsappNumber": "918744075807",
+  "whatsappDefaultMessage": "Hi Digitrum! I'd like to know more about your courses.",
+  "instagramUrl": "https://instagram.com/Digitrum.institute",
+  "instagramHandle": "@Digitrum.institute",
+  "address": "727J+4R3, New Canal Rd, Mothrowala, Dehradun, Uttarakhand 248121",
+  "hours": [
+    {
+      "day": "Mon – Fri",
+      "time": "11:00 AM – 6:00 PM"
+    },
+    {
+      "day": "Saturday, Sunday",
+      "time": "Closed"
+    }
+  ]
+}

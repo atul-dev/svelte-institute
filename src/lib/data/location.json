@@ -1,0 +1,12 @@
+{
+  "address": "727J+4R3, New Canal Rd, Mothrowala, Dehradun, Uttarakhand 248121",
+  "mapsLink": "https://maps.app.goo.gl/V761MXcAqGggqsF59",
+  "lat": 30.26291324252495,
+  "lng": 78.03208698285647,
+  "showMap": true,
+  "derived": {
+    "mapsOpenUrl": "https://maps.app.goo.gl/V761MXcAqGggqsF59",
+    "mapsDirectionsUrl": "https://www.google.com/maps/dir/?api=1&destination=30.26291324252495%2C78.03208698285647",
+    "mapsEmbedUrl": "https://www.google.com/maps?q=30.26291324252495%2C78.03208698285647&z=16&output=embed"
+  }
+}
