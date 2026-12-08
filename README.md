@@ -60,12 +60,32 @@ docs/                            the original rebuild spec
 
 ## Images
 
-`static/images/` currently holds **generated placeholder images** (the original photos were not in the
-docs archive). Replace any file with a real photo of the same name and size — no code change needed:
+Photos are from [Unsplash](https://unsplash.com/license) (free for commercial use, no attribution
+required). Swap in real photos of the institute any time:
 
-- `images/hero-{640,1080,1600,2000}.webp` — hero, same photo at 4 widths
-- `images/courses/<course-id>.webp` — 800×500, under ~100 KB
-- `images/og.jpg` — 1200×630 link preview
+```bash
+node scripts/process-photos.mjs path/to/folder   # hero.jpg + <course-id>.jpg, any size
+```
+
+It crops and compresses them into `static/images/` (courses 800×500 WebP, hero at 4 widths, and the
+1200×630 link-preview `og.jpg`). `npm run images -- --force` restores the generated placeholders.
+
+| Image | Unsplash photo |
+|---|---|
+| hero, og.jpg | `photo-1522202176988-66273c2fd55f` |
+| computer-basic-to-advance | `photo-1531482615713-2afd69097998` |
+| ccc | `photo-1434030216411-0b793f4b4173` |
+| dca | `photo-1524178232363-1fb2b075b655` |
+| adca | `photo-1513258496099-48168024aec0` |
+| digital-marketing | `photo-1557838923-2985c318be48` |
+| ai-tools-prompt-engineering | `photo-1677442136019-21780ecad995` |
+| power-bi-data-analytics | `photo-1551288049-bebda4e38f71` |
+| tally-prime-gst | `photo-1554224154-26032ffc0d07` |
+| python | `photo-1526379095098-d400fd0bf935` |
+| java | `photo-1555066931-4365d14bab8c` |
+| cpp | `photo-1461749280684-dccba630e2f6` |
+
+(Each is at `https://images.unsplash.com/<id>`.)
 
 ## Deploying (free)
 
