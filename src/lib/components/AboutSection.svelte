@@ -24,8 +24,8 @@
           <li
             class="flex items-center gap-3 rounded-2xl bg-white p-4 text-fluid-sm font-semibold text-ink ring-1 ring-line {i === FEATURES.length - 1 ? 'sm:col-span-2' : ''}"
           >
-            <span class="grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-brand-50 text-brand-600">
-              <Check class="h-4 w-4" />
+            <span class="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-emerald-500 text-white shadow-md shadow-emerald-500/30 ring-4 ring-emerald-50">
+              <Check class="h-4 w-4 [stroke-width:3]" />
             </span>
             {feature}
           </li>
@@ -98,7 +98,7 @@
         type="button"
         onclick={onContact}
         aria-haspopup="dialog"
-        class="tap-target mx-auto mt-7 flex h-12 items-center justify-center gap-2 rounded-2xl bg-accent-500 px-7 text-fluid-sm font-bold text-ink shadow-lg shadow-accent-500/25 transition hover:bg-accent-400 active:scale-[0.97]"
+        class="btn btn-primary mx-auto mt-7 h-12 rounded-2xl px-7 text-fluid-sm"
       >
         Book a free demo <ArrowRight class="h-4 w-4" />
       </button>

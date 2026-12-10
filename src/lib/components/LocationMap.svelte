@@ -22,7 +22,7 @@
       href={mapsDirectionsUrl}
       target="_blank"
       rel="noreferrer"
-      class="tap-target flex h-12 items-center justify-center gap-2 rounded-2xl bg-brand-600 px-3 text-fluid-sm font-bold text-white shadow-lg shadow-brand-600/20 transition hover:bg-brand-700 active:scale-[0.97]"
+      class="btn btn-navy h-12 rounded-2xl px-3 text-fluid-sm"
     >
       <MapPin class="h-4 w-4" /> Get directions
     </a>
@@ -30,7 +30,7 @@
       href={mapsOpenUrl}
       target="_blank"
       rel="noreferrer"
-      class="tap-target flex h-12 items-center justify-center gap-2 rounded-2xl border border-line bg-white px-3 text-fluid-sm font-bold text-ink transition hover:border-ink/30 active:scale-[0.97]"
+      class="btn btn-outline h-12 rounded-2xl px-3 text-fluid-sm"
     >
       Open in Maps <ArrowRight class="h-4 w-4" />
     </a>

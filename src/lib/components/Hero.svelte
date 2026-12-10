@@ -24,7 +24,7 @@
         type="button"
         onclick={onContact}
         aria-haspopup="dialog"
-        class="tap-target h-11 rounded-full bg-ink px-5 text-fluid-xs font-bold text-white transition active:scale-95"
+        class="btn btn-primary h-11 rounded-full px-5 text-fluid-xs"
       >
         Enquire
       </button>
@@ -38,7 +38,7 @@
       <p
         class="inline-flex items-center gap-2 rounded-full bg-white px-3 py-1.5 text-fluid-xs font-bold text-ink shadow-sm ring-1 ring-line"
       >
-        <span class="grid h-5 w-5 place-items-center rounded-full bg-brand-600 text-white"><Check class="h-3 w-3" /></span>
+        <span class="grid h-5 w-5 place-items-center rounded-full bg-emerald-500 text-white"><Check class="h-3 w-3" /></span>
         Certified &amp; authorized training centre
       </p>
 
@@ -48,12 +48,12 @@
         </span>
         <span class="mt-3 block font-display text-fluid-4xl font-extrabold tracking-tight text-ink">
           Learn calmly.<br />Grow
-          <span class="relative whitespace-nowrap text-brand-600"
+          <span class="relative whitespace-nowrap text-accent-600"
             >confidently.<svg
               aria-hidden="true"
               viewBox="0 0 300 14"
               preserveAspectRatio="none"
-              class="absolute -bottom-1.5 left-0 h-3 w-full text-accent-400"
+              class="absolute -bottom-1.5 left-0 h-3 w-full text-ink"
               ><path d="M3 10C60 3 140 2 297 8" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" /></svg
             ></span
           >
@@ -70,13 +70,13 @@
           type="button"
           onclick={onContact}
           aria-haspopup="dialog"
-          class="tap-target flex h-12 items-center justify-center rounded-2xl bg-brand-600 px-3 text-fluid-sm font-bold text-white shadow-lg shadow-brand-600/25 transition hover:bg-brand-700 active:scale-[0.97]"
+          class="btn btn-primary h-12 rounded-2xl px-3 text-fluid-sm"
         >
           Enquire / Join now
         </button>
         <a
           href="#courses"
-          class="tap-target flex h-12 items-center justify-center rounded-2xl border border-line bg-white px-3 text-fluid-sm font-bold text-ink transition hover:border-ink/30 active:scale-[0.97]"
+          class="btn btn-outline h-12 rounded-2xl px-3 text-fluid-sm"
         >
           See courses →
         </a>
@@ -112,7 +112,7 @@
       <div
         class="absolute -bottom-5 left-4 flex animate-float items-center gap-3 rounded-2xl bg-white px-4 py-3 shadow-xl shadow-brand-950/10 ring-1 ring-line"
       >
-        <span class="grid h-9 w-9 place-items-center rounded-xl bg-accent-400 text-lg" aria-hidden="true">🎓</span>
+        <span class="grid h-9 w-9 place-items-center rounded-xl bg-accent-100 text-lg" aria-hidden="true">🎓</span>
         <span>
           <span class="block text-sm font-bold text-ink">Free demo class</span>
           <span class="block text-xs text-ink-muted">Try before you join</span>

@@ -30,7 +30,7 @@
             {#if dots}
               <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-[3px] bg-accent-400" aria-hidden="true"></span>
             {:else}
-              <span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-brand-50 text-brand-600"><Check class="h-3 w-3" /></span>
+              <span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-emerald-500 text-white"><Check class="h-3 w-3 [stroke-width:3]" /></span>
             {/if}
             <span>{item}</span>
           </li>
@@ -47,7 +47,7 @@
         <button
           type="button"
           onclick={() => onEnquire(c.title)}
-          class="tap-target flex h-12 w-full items-center justify-center rounded-2xl bg-brand-600 text-fluid-sm font-bold text-white shadow-lg shadow-brand-600/20 transition hover:bg-brand-700 active:scale-[0.98]"
+          class="btn btn-primary h-12 w-full rounded-2xl text-fluid-sm"
         >
           Enquire about this course
         </button>

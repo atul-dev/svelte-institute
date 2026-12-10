@@ -44,7 +44,7 @@
       </span>
     </a>
     <a href={telHref} class={rowClass}>
-      <span class="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-brand-600 text-white"><Phone class="h-5 w-5" /></span>
+      <span class="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-ink text-white"><Phone class="h-5 w-5" /></span>
       <span>
         <span class="block text-fluid-sm font-bold text-ink">Call us</span>
         <span class="block text-fluid-xs text-ink-muted">{INSTITUTE.phoneDisplay}</span>

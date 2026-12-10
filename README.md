@@ -15,6 +15,9 @@ The full spec it was built from is in [`docs/`](docs/README.md).
   `node scripts/brand-icons.mjs` rebuilds the favicon and iPhone icon from the mark.
 - **Colours:** brand navy `#012360` (`ink`, `brand-*`) and orange `#F77601` (`accent-*`) on a warm
   paper `#FAF7F2` background. Defined in `tailwind.config.js`.
+- **Buttons** (`src/app.css`): `btn` + `btn-primary` (orange with navy text — every action:
+  Enquire, Join now, Book a demo), `btn-navy` (solid secondary, e.g. Get directions) or
+  `btn-outline` (View details, See courses). Ticks are green (`emerald-500`).
 - **Type:** Bricolage Grotesque (headings) + Plus Jakarta Sans (body), from Google Fonts.
 - **Motif:** a subtle dot grid and small orange "pixels", echoing the logo.
 

@@ -1,7 +1,6 @@
 <script lang="ts">
   import { COURSES, INSTITUTE, badgeClass, type Course } from '$lib/data';
   import ArrowRight from '$lib/icons/ArrowRight.svelte';
-  import Clock from '$lib/icons/Clock.svelte';
   import SectionHeading from './SectionHeading.svelte';
   import SkeletonImage from './SkeletonImage.svelte';
 
@@ -67,15 +66,12 @@
             </h3>
           </div>
           <p class="text-fluid-xs text-ink-muted">{course.desc}</p>
-          <p class="inline-flex items-center gap-1.5 text-fluid-xs font-semibold text-ink-soft">
-            <Clock class="h-3.5 w-3.5 text-brand-500" />{course.schedule}
-          </p>
           <div class="relative z-10 mt-auto grid grid-cols-2 gap-2.5 pt-2">
             <button
               type="button"
               onclick={() => onDetails(course)}
               aria-label="View details: {course.title}"
-              class="tap-target h-11 rounded-xl border border-line bg-white text-fluid-sm font-bold text-ink transition hover:border-ink/30 active:scale-[0.97]"
+              class="btn btn-outline h-11 rounded-xl text-fluid-sm"
             >
               View details
             </button>
@@ -83,7 +79,7 @@
               type="button"
               onclick={() => onEnquire(course.title)}
               aria-haspopup="dialog"
-              class="tap-target flex h-11 items-center justify-center gap-1.5 rounded-xl bg-brand-600 text-fluid-sm font-bold text-white transition hover:bg-brand-700 active:scale-[0.97]"
+              class="btn btn-primary h-11 rounded-xl text-fluid-sm"
             >
               Join now <ArrowRight class="h-4 w-4" />
             </button>
