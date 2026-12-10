@@ -8,18 +8,21 @@ The full spec it was built from is in [`docs/`](docs/README.md).
 
 ## Design
 
-- **Logo:** the Digitrum logo (pixelated "D" with a play button, DIGI navy + TRUM orange). The
-  originals are in `docs/brand/`; vector traces are in `static/brand/`
-  (`digitrum-logo.svg`, `digitrum-logo-white.svg`, `digitrum-mark.svg`, `digitrum-wordmark.svg`).
-  On the site they are `LogoMark.svelte` + `LogoWordmark.svelte` (pass `dark` for the white version).
-  `node scripts/brand-icons.mjs` rebuilds the favicon and iPhone icon from the mark.
-- **Colours:** brand navy `#012360` (`ink`, `brand-*`) and orange `#F77601` (`accent-*`) on a warm
-  paper `#FAF7F2` background. Defined in `tailwind.config.js`.
-- **Buttons** (`src/app.css`): `btn` + `btn-primary` (orange with navy text — every action:
-  Enquire, Join now, Book a demo), `btn-navy` (solid secondary, e.g. Get directions) or
-  `btn-outline` (View details, See courses). Ticks are green (`emerald-500`).
+- **Logo:** the Digitrum logo (pixelated "D" with a play button), recoloured to the site palette:
+  an indigo gradient "D" with an amber play button, wordmark DIGI ink + TRUM indigo. The
+  originals (navy/orange) are in `docs/brand/`; vector traces are in `static/brand/`
+  (`digitrum-mark.svg` and `digitrum-wordmark.svg` are the source traces; `digitrum-logo.svg`,
+  `digitrum-logo-white.svg` and the `-indigo` files are recoloured exports). Colours live in
+  `scripts/brand.mjs`; `node scripts/brand-components.mjs` rebuilds `LogoMark.svelte` +
+  `LogoWordmark.svelte` (pass `dark` for the white version) and `node scripts/brand-icons.mjs`
+  rebuilds the favicon and iPhone icon.
+- **Colours:** ink `#0E1530` (`ink`), indigo `#4F46E5` (`brand-*`) and amber `#FBBF24` (`accent-*`)
+  on a warm paper `#FAF7F2` background. Defined in `tailwind.config.js`.
+- **Buttons** (`src/app.css`): `btn` + `btn-primary` (indigo — every main action: Enquire,
+  Join now, Get directions), `btn-navy` (solid ink), `btn-accent` (amber, only on the dark
+  "Book a free demo" band) or `btn-outline` (View details, See courses). Ticks are green (`emerald-500`).
 - **Type:** Bricolage Grotesque (headings) + Plus Jakarta Sans (body), from Google Fonts.
-- **Motif:** a subtle dot grid and small orange "pixels", echoing the logo.
+- **Motif:** a subtle dot grid and small amber "pixels", echoing the logo.
 
 ## Quick start
 

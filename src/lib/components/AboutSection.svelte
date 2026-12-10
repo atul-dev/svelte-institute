@@ -98,7 +98,7 @@
         type="button"
         onclick={onContact}
         aria-haspopup="dialog"
-        class="btn btn-primary mx-auto mt-7 h-12 rounded-2xl px-7 text-fluid-sm"
+        class="btn btn-accent mx-auto mt-7 h-12 rounded-2xl px-7 text-fluid-sm"
       >
         Book a free demo <ArrowRight class="h-4 w-4" />
       </button>

@@ -32,15 +32,15 @@ if (hero) {
   const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
   const F = "'Bricolage Grotesque', 'DejaVu Sans', sans-serif";
   const overlay = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630">
-    <defs><linearGradient id="o" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#012360" stop-opacity=".96"/><stop offset=".55" stop-color="#012360" stop-opacity=".82"/><stop offset="1" stop-color="#012360" stop-opacity=".15"/></linearGradient>
+    <defs><linearGradient id="o" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0E1530" stop-opacity=".96"/><stop offset=".55" stop-color="#0E1530" stop-opacity=".82"/><stop offset="1" stop-color="#0E1530" stop-opacity=".15"/></linearGradient>
     </defs>
     <rect width="1200" height="630" fill="url(#o)"/>
     ${(() => { const m = place(MARK, 80, 78, 84, true); return m.svg + place(WORDMARK, 80 + m.width + 22, 103, 36, true).svg; })()}
     <text x="80" y="320" font-family="${F}" font-weight="800" font-size="66" fill="#fff">Learn calmly.</text>
-    <text x="80" y="395" font-family="${F}" font-weight="800" font-size="66" fill="#FFAA5E">Grow confidently.</text>
+    <text x="80" y="395" font-family="${F}" font-weight="800" font-size="66" fill="#A5B4FC">Grow confidently.</text>
     <text x="80" y="460" font-family="${F}" font-size="28" fill="#CBD5E1">${esc(institute.tagline)}</text>
-    <rect x="80" y="505" width="520" height="62" rx="31" fill="#F77601"/>
-    <text x="340" y="545" text-anchor="middle" font-family="${F}" font-weight="700" font-size="26" fill="#012360">${esc(institute.phoneDisplay)} · Free demo</text>
+    <rect x="80" y="505" width="520" height="62" rx="31" fill="#FBBF24"/>
+    <text x="340" y="545" text-anchor="middle" font-family="${F}" font-weight="700" font-size="26" fill="#0E1530">${esc(institute.phoneDisplay)} · Free demo</text>
   </svg>`;
   await sharp(hero).rotate().resize(1200, 630, { fit: 'cover' })
     .composite([{ input: Buffer.from(overlay) }]).jpeg({ quality: 82, mozjpeg: true }).toFile('static/images/og.jpg');

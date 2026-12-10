@@ -22,7 +22,7 @@
       href={mapsDirectionsUrl}
       target="_blank"
       rel="noreferrer"
-      class="btn btn-navy h-12 rounded-2xl px-3 text-fluid-sm"
+      class="btn btn-primary h-12 rounded-2xl px-3 text-fluid-sm"
     >
       <MapPin class="h-4 w-4" /> Get directions
     </a>

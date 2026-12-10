@@ -86,7 +86,7 @@
         type="button"
         onclick={onContact}
         aria-haspopup="dialog"
-        class="btn btn-primary h-11 rounded-full px-5 text-sm"
+        class="btn btn-navy h-11 rounded-full px-5 text-sm"
       >
         Enquire
       </button>

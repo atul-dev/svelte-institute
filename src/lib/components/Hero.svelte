@@ -24,7 +24,7 @@
         type="button"
         onclick={onContact}
         aria-haspopup="dialog"
-        class="btn btn-primary h-11 rounded-full px-5 text-fluid-xs"
+        class="btn btn-navy h-11 rounded-full px-5 text-fluid-xs"
       >
         Enquire
       </button>
@@ -48,12 +48,12 @@
         </span>
         <span class="mt-3 block font-display text-fluid-4xl font-extrabold tracking-tight text-ink">
           Learn calmly.<br />Grow
-          <span class="relative whitespace-nowrap text-accent-600"
+          <span class="relative whitespace-nowrap text-brand-600"
             >confidently.<svg
               aria-hidden="true"
               viewBox="0 0 300 14"
               preserveAspectRatio="none"
-              class="absolute -bottom-1.5 left-0 h-3 w-full text-ink"
+              class="absolute -bottom-1.5 left-0 h-3 w-full text-accent-400"
               ><path d="M3 10C60 3 140 2 297 8" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" /></svg
             ></span
           >
@@ -112,7 +112,7 @@
       <div
         class="absolute -bottom-5 left-4 flex animate-float items-center gap-3 rounded-2xl bg-white px-4 py-3 shadow-xl shadow-brand-950/10 ring-1 ring-line"
       >
-        <span class="grid h-9 w-9 place-items-center rounded-xl bg-accent-100 text-lg" aria-hidden="true">🎓</span>
+        <span class="grid h-9 w-9 place-items-center rounded-xl bg-accent-400 text-lg" aria-hidden="true">🎓</span>
         <span>
           <span class="block text-sm font-bold text-ink">Free demo class</span>
           <span class="block text-xs text-ink-muted">Try before you join</span>

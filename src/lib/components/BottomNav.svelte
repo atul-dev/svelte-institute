@@ -34,9 +34,9 @@
         onclick={() => (isContact ? onContact() : onNavigate(id))}
         class="relative flex min-h-[56px] flex-col items-center justify-center gap-1 transition active:scale-95"
       >
-        <span class="absolute top-1.5 h-1 w-8 rounded-full {active ? 'bg-accent-500' : 'bg-transparent'}" aria-hidden="true"></span>
-        <Icon class="h-6 w-6 {active ? 'text-ink' : 'text-slate-400'}" />
-        <span class="text-[11px] font-bold {active ? 'text-ink' : 'text-ink-muted'}">{label}</span>
+        <span class="absolute top-1.5 h-1 w-8 rounded-full {active ? 'bg-brand-600' : 'bg-transparent'}" aria-hidden="true"></span>
+        <Icon class="h-6 w-6 {active ? 'text-brand-600' : 'text-slate-400'}" />
+        <span class="text-[11px] font-bold {active ? 'text-brand-600' : 'text-ink-muted'}">{label}</span>
       </button>
     {/each}
   </div>

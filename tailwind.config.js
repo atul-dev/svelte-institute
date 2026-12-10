@@ -4,15 +4,15 @@ export default {
   theme: {
     extend: {
       colors: {
-        // Brand: navy #012360 and orange #F77601 (from the Digitrum logo)
-        ink: { DEFAULT: '#012360', soft: '#344260', muted: '#5A6479' },
+        // Calm palette: ink text, indigo primary, amber accent (logo recoloured to match)
+        ink: { DEFAULT: '#0E1530', soft: '#3B4256', muted: '#5F6478' },
         brand: {
-          50: '#EEF3FC', 100: '#DCE6F8', 200: '#B8CCF0', 300: '#89A8E2', 400: '#5680CF',
-          500: '#2C5DB8', 600: '#17469B', 700: '#0F377D', 800: '#0A2B63', 900: '#012360', 950: '#011838',
+          50: '#EEF2FF', 100: '#E0E7FF', 200: '#C7D2FE', 300: '#A5B4FC', 400: '#818CF8',
+          500: '#6366F1', 600: '#4F46E5', 700: '#4338CA', 800: '#3730A3', 900: '#312E81', 950: '#1E1B4B',
         },
         accent: {
-          50: '#FFF5EB', 100: '#FFE7CF', 200: '#FFCB9A', 300: '#FFAA5E', 400: '#FC8A26',
-          500: '#F77601', 600: '#D66400', 700: '#AE4F00', 800: '#8A3F04', 900: '#713408',
+          50: '#FFFBEB', 100: '#FEF3C7', 200: '#FDE68A', 300: '#FCD34D', 400: '#FBBF24',
+          500: '#F59E0B', 600: '#D97706', 700: '#B45309', 800: '#92400E', 900: '#78350F',
         },
         paper: '#FAF7F2',
         line: '#E9E3D8',

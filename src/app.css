@@ -40,21 +40,22 @@
   }
 }
 
-/* Buttons: one system from the logo's complementary pair (blue–orange).
-   60-30-10: paper background, navy structure/text, orange only for actions.
-   Orange carries navy text (5.4:1 contrast); white on orange would fail WCAG. */
+/* Buttons: one system. Indigo for actions, ink for secondary solids, amber only on dark bands. */
 @layer components {
   .btn {
     @apply inline-flex min-h-[44px] min-w-[44px] items-center justify-center gap-2 font-bold transition duration-200 active:scale-[0.97];
   }
   .btn-primary {
-    @apply bg-accent-500 text-ink shadow-lg shadow-accent-500/25 hover:-translate-y-px hover:bg-accent-400 hover:shadow-accent-500/40;
+    @apply bg-brand-600 text-white shadow-lg shadow-brand-600/25 hover:bg-brand-700;
   }
   .btn-navy {
-    @apply bg-ink text-white shadow-lg shadow-ink/20 hover:bg-brand-800;
+    @apply bg-ink text-white shadow-md shadow-ink/20 hover:bg-brand-800;
+  }
+  .btn-accent {
+    @apply bg-accent-400 text-ink shadow-lg shadow-accent-400/20 hover:bg-accent-300;
   }
   .btn-outline {
-    @apply border-2 border-ink/15 bg-white text-ink hover:border-ink hover:bg-brand-50;
+    @apply border border-line bg-white text-ink hover:border-ink/30;
   }
 }
 
@@ -71,7 +72,7 @@
   }
   /* Subtle dot grid, the "pixel" texture of the brand */
   .bg-dots {
-    background-image: radial-gradient(rgb(1 35 96 / 0.09) 1px, transparent 1px);
+    background-image: radial-gradient(rgb(14 21 48 / 0.09) 1px, transparent 1px);
     background-size: 22px 22px;
   }
   .bg-dots-light {
