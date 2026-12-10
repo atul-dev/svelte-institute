@@ -35,7 +35,7 @@
   <div class="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 lg:gap-6">
     {#each visible as course (course.id)}
       <article
-        class="group relative flex flex-col rounded-[1.75rem] border border-line bg-white p-2 transition duration-300 hover:-translate-y-1 hover:border-indigo-200 hover:shadow-xl hover:shadow-indigo-950/10"
+        class="group relative flex flex-col rounded-[1.75rem] border border-line bg-white p-2 transition duration-300 hover:-translate-y-1 hover:border-brand-200 hover:shadow-xl hover:shadow-brand-950/10"
       >
         <div class="relative">
           <SkeletonImage
@@ -60,7 +60,7 @@
                 type="button"
                 data-card-link
                 onclick={() => onDetails(course)}
-                class="text-left after:absolute after:inset-0 after:rounded-[1.75rem] after:content-[''] focus-visible:outline-none after:focus-visible:ring-2 after:focus-visible:ring-indigo-500"
+                class="text-left after:absolute after:inset-0 after:rounded-[1.75rem] after:content-[''] focus-visible:outline-none after:focus-visible:ring-2 after:focus-visible:ring-brand-500"
               >
                 {course.title}
               </button>
@@ -68,7 +68,7 @@
           </div>
           <p class="text-fluid-xs text-ink-muted">{course.desc}</p>
           <p class="inline-flex items-center gap-1.5 text-fluid-xs font-semibold text-ink-soft">
-            <Clock class="h-3.5 w-3.5 text-indigo-500" />{course.schedule}
+            <Clock class="h-3.5 w-3.5 text-brand-500" />{course.schedule}
           </p>
           <div class="relative z-10 mt-auto grid grid-cols-2 gap-2.5 pt-2">
             <button
@@ -83,7 +83,7 @@
               type="button"
               onclick={() => onEnquire(course.title)}
               aria-haspopup="dialog"
-              class="tap-target flex h-11 items-center justify-center gap-1.5 rounded-xl bg-indigo-600 text-fluid-sm font-bold text-white transition hover:bg-indigo-700 active:scale-[0.97]"
+              class="tap-target flex h-11 items-center justify-center gap-1.5 rounded-xl bg-brand-600 text-fluid-sm font-bold text-white transition hover:bg-brand-700 active:scale-[0.97]"
             >
               Join now <ArrowRight class="h-4 w-4" />
             </button>

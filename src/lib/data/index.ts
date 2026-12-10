@@ -35,6 +35,6 @@ export const CATEGORY_BADGE: Record<string, string> = {
   Computer: 'bg-sky-100 text-sky-700',
   'Digital & AI': 'bg-violet-100 text-violet-700',
   Accounting: 'bg-emerald-100 text-emerald-700',
-  Programming: 'bg-amber-100 text-amber-800',
+  Programming: 'bg-accent-100 text-accent-800',
 };
 export const badgeClass = (category: string) => CATEGORY_BADGE[category] ?? 'bg-stone-100 text-stone-600';

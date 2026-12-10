@@ -20,10 +20,10 @@
     }
   }
   ::selection {
-    @apply bg-indigo-100 text-indigo-900;
+    @apply bg-brand-100 text-brand-900;
   }
   :focus-visible {
-    outline: 2px solid theme('colors.indigo.500');
+    outline: 2px solid theme('colors.brand.500');
     outline-offset: 2px;
   }
   @media (prefers-reduced-motion: reduce) {
@@ -53,7 +53,7 @@
   }
   /* Subtle dot grid, the "pixel" texture of the brand */
   .bg-dots {
-    background-image: radial-gradient(rgb(14 21 48 / 0.09) 1px, transparent 1px);
+    background-image: radial-gradient(rgb(1 35 96 / 0.09) 1px, transparent 1px);
     background-size: 22px 22px;
   }
   .bg-dots-light {

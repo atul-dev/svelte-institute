@@ -52,7 +52,8 @@ test.describe('page basics', () => {
 test.describe('hero', () => {
   test('logo, h1 and CTA in the first screen', async ({ page }) => {
     const logo = page.getByRole('link', { name: institute.name }).filter({ visible: true }).first();
-    await expect(logo).toHaveText('Digitrum.');
+    await expect(logo.locator('svg')).toHaveCount(2);
+    await expect(logo).toHaveText('');
     await expect(logo).not.toContainText('Institute');
     await expect(page.locator('h1')).toContainText('Computer & Digital Marketing Courses in Dehradun');
     await expect(page.locator('h1')).toBeInViewport();

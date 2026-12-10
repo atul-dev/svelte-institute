@@ -5,6 +5,7 @@
 //   npm run images -- --force → overwrites everything
 import sharp from 'sharp';
 import { existsSync, mkdirSync, readFileSync } from 'node:fs';
+import { MARK, place } from './brand.mjs';
 
 const force = process.argv.includes('--force');
 const courses = JSON.parse(readFileSync('src/lib/data/courses.json', 'utf8'));
@@ -28,13 +29,9 @@ async function write(path, svg, fmt, w, h) {
   console.log('wrote', path);
 }
 
-// The brand mark (keep in sync with src/lib/components/LogoMark.svelte)
-const mark = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s / 48})">
-  <rect width="48" height="48" rx="14" fill="url(#mk)"/>
-  <path d="M20.5 13.5H15.5V34.5H23A10.5 10.5 0 0 0 30.4 16.6" fill="none" stroke="#fff" stroke-width="5.5" stroke-linejoin="round"/>
-  <rect x="22.25" y="10.75" width="5.5" height="5.5" rx="1.4" fill="#FBBF24"/>
-  <rect x="31" y="7" width="4.5" height="4.5" rx="1.2" fill="#FCD34D"/></g>`;
-const markGrad = '<linearGradient id="mk" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6366F1"/><stop offset="1" stop-color="#3730A3"/></linearGradient>';
+// The brand mark, from static/brand/ (size = height in px)
+const mark = (x, y, s) => place(MARK, x, y, s).svg;
+const markGrad = '';
 
 // Pixel scatter, the brand texture
 const pixels = (seed, n, w, h, color, max = 0.5) => {
@@ -121,10 +118,9 @@ const og = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" vi
   <text x="350" y="558" text-anchor="middle" font-family="${FONT}" font-weight="700" font-size="26" fill="#0E1530">${esc(institute.phoneDisplay)} · Free demo</text>
 </svg>`;
 
-const touch = readFileSync('static/favicon.svg', 'utf8');
 
 for (const w of [640, 1080, 1600, 2000]) await write(`static/images/hero-${w}.webp`, hero(w, Math.round(w * 0.625)), 'webp', w, Math.round(w * 0.625));
 for (const c of courses) await write(`static/${c.img.replace(/^\//, '')}`, course(c), 'webp', 800, 500);
 await write('static/images/og.jpg', og, 'jpg', 1200, 630);
 // iOS draws its own rounded corners, so fill the square
-await write('static/apple-touch-icon.png', touch.replace('rx="14"', 'rx="0"'), 'png', 180, 180);
+// favicon and apple-touch-icon: see scripts/brand-icons.mjs

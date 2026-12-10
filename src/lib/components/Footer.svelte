@@ -44,7 +44,7 @@
     </div>
 
     <nav aria-label="Courses" class="hidden md:block">
-      <h2 class="text-xs font-bold uppercase tracking-[0.18em] text-amber-300">Courses</h2>
+      <h2 class="text-xs font-bold uppercase tracking-[0.18em] text-accent-300">Courses</h2>
       <ul class="mt-4 space-y-2">
         {#each COURSES as course (course.id)}
           <li>
@@ -57,10 +57,10 @@
     </nav>
 
     <div class="hidden md:block">
-      <h2 class="text-xs font-bold uppercase tracking-[0.18em] text-amber-300">Visit or call</h2>
+      <h2 class="text-xs font-bold uppercase tracking-[0.18em] text-accent-300">Visit or call</h2>
       <div class="mt-4 space-y-4 text-sm">
         <a href={mapsOpenUrl} target="_blank" rel="noreferrer" class="block transition hover:text-white">{INSTITUTE.address}</a>
-        <a href={telHref} class="block font-display text-lg font-bold text-white hover:text-amber-300">{INSTITUTE.phoneDisplay}</a>
+        <a href={telHref} class="block font-display text-lg font-bold text-white hover:text-accent-300">{INSTITUTE.phoneDisplay}</a>
         <ul class="space-y-1">
           {#each INSTITUTE.hours as h (h.day)}
             <li>{h.day}: <strong class="text-white">{h.time}</strong></li>

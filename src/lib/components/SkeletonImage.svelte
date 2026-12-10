@@ -35,16 +35,16 @@
   });
 </script>
 
-<div class="relative overflow-hidden bg-indigo-50 {klass}">
+<div class="relative overflow-hidden bg-brand-50 {klass}">
   {#if !loaded && !failed}
-    <div class="absolute inset-0 overflow-hidden bg-indigo-50" aria-hidden="true">
+    <div class="absolute inset-0 overflow-hidden bg-brand-50" aria-hidden="true">
       <div class="absolute inset-0 -translate-x-full animate-shimmer bg-gradient-to-r from-transparent via-white/70 to-transparent"></div>
       <span class="absolute inset-0 grid place-items-center text-fluid-lg opacity-60">{emoji}</span>
     </div>
   {/if}
 
   {#if failed}
-    <div class="absolute inset-0 grid place-items-center bg-gradient-to-br from-indigo-50 to-amber-50 text-4xl">
+    <div class="absolute inset-0 grid place-items-center bg-gradient-to-br from-brand-50 to-accent-50 text-4xl">
       <span aria-hidden="true">{emoji}</span>
     </div>
   {:else}

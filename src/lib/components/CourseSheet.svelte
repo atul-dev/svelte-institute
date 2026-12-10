@@ -28,9 +28,9 @@
         {#each items as item (item)}
           <li class="flex gap-3 text-fluid-sm text-ink-soft">
             {#if dots}
-              <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-[3px] bg-amber-400" aria-hidden="true"></span>
+              <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-[3px] bg-accent-400" aria-hidden="true"></span>
             {:else}
-              <span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-indigo-50 text-indigo-600"><Check class="h-3 w-3" /></span>
+              <span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-brand-50 text-brand-600"><Check class="h-3 w-3" /></span>
             {/if}
             <span>{item}</span>
           </li>
@@ -47,7 +47,7 @@
         <button
           type="button"
           onclick={() => onEnquire(c.title)}
-          class="tap-target flex h-12 w-full items-center justify-center rounded-2xl bg-indigo-600 text-fluid-sm font-bold text-white shadow-lg shadow-indigo-600/20 transition hover:bg-indigo-700 active:scale-[0.98]"
+          class="tap-target flex h-12 w-full items-center justify-center rounded-2xl bg-brand-600 text-fluid-sm font-bold text-white shadow-lg shadow-brand-600/20 transition hover:bg-brand-700 active:scale-[0.98]"
         >
           Enquire about this course
         </button>
@@ -57,7 +57,7 @@
 
     <div class="flex items-start justify-between gap-4">
       <div>
-        <p class="text-fluid-xs font-bold uppercase tracking-[0.18em] text-indigo-700">{c.category}</p>
+        <p class="text-fluid-xs font-bold uppercase tracking-[0.18em] text-brand-700">{c.category}</p>
         <h2 class="mt-1 font-display text-fluid-xl font-bold tracking-tight text-ink">{c.title}</h2>
       </div>
       <button
@@ -70,12 +70,12 @@
       </button>
     </div>
 
-    <img src={asset(c.img)} alt="{c.title} course" decoding="async" class="mt-4 aspect-[16/9] w-full rounded-2xl bg-indigo-50 object-cover" />
+    <img src={asset(c.img)} alt="{c.title} course" decoding="async" class="mt-4 aspect-[16/9] w-full rounded-2xl bg-brand-50 object-cover" />
 
     <div class="mt-4 flex flex-wrap gap-2 text-fluid-xs">
-      <span class="inline-flex items-center gap-1.5 rounded-full bg-paper px-3 py-1.5 font-semibold text-ink-soft ring-1 ring-line"><Clock class="h-3.5 w-3.5 text-indigo-500" />{c.schedule}</span>
+      <span class="inline-flex items-center gap-1.5 rounded-full bg-paper px-3 py-1.5 font-semibold text-ink-soft ring-1 ring-line"><Clock class="h-3.5 w-3.5 text-brand-500" />{c.schedule}</span>
       {#if c.level}
-        <span class="rounded-full bg-indigo-50 px-3 py-1.5 font-semibold text-indigo-700">{c.level}</span>
+        <span class="rounded-full bg-brand-50 px-3 py-1.5 font-semibold text-brand-700">{c.level}</span>
       {/if}
     </div>
 

@@ -8,12 +8,15 @@ The full spec it was built from is in [`docs/`](docs/README.md).
 
 ## Design
 
-- **Logo:** a "D" whose top-right corner breaks into saffron pixels — learning meets digital.
-  One SVG source: `src/lib/components/LogoMark.svelte` (also `static/favicon.svg`).
-- **Colours:** paper `#FAF7F2` background, ink `#0E1530` text, indigo (Tailwind `indigo-600`) as the
-  primary, saffron (`amber-400`) as the accent. Defined in `tailwind.config.js`.
+- **Logo:** the Digitrum logo (pixelated "D" with a play button, DIGI navy + TRUM orange). The
+  originals are in `docs/brand/`; vector traces are in `static/brand/`
+  (`digitrum-logo.svg`, `digitrum-logo-white.svg`, `digitrum-mark.svg`, `digitrum-wordmark.svg`).
+  On the site they are `LogoMark.svelte` + `LogoWordmark.svelte` (pass `dark` for the white version).
+  `node scripts/brand-icons.mjs` rebuilds the favicon and iPhone icon from the mark.
+- **Colours:** brand navy `#012360` (`ink`, `brand-*`) and orange `#F77601` (`accent-*`) on a warm
+  paper `#FAF7F2` background. Defined in `tailwind.config.js`.
 - **Type:** Bricolage Grotesque (headings) + Plus Jakarta Sans (body), from Google Fonts.
-- **Motif:** a subtle dot grid and small rounded "pixels" (section eyebrows, list bullets).
+- **Motif:** a subtle dot grid and small orange "pixels", echoing the logo.
 
 ## Quick start
 

@@ -46,7 +46,7 @@
         <div
           class="invisible absolute left-1/2 top-full w-[560px] -translate-x-1/2 pt-3 opacity-0 transition-[opacity,visibility] duration-150 group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100"
         >
-          <div class="rounded-[1.75rem] border border-line bg-white p-3 shadow-2xl shadow-indigo-950/10">
+          <div class="rounded-[1.75rem] border border-line bg-white p-3 shadow-2xl shadow-brand-950/10">
             <ul class="grid grid-cols-2 gap-1">
               {#each COURSES as course (course.id)}
                 <li>
@@ -67,7 +67,7 @@
             <a
               href="#courses"
               onclick={blur}
-              class="mt-2 flex h-10 items-center justify-center rounded-2xl bg-paper text-sm font-bold text-indigo-700 hover:bg-indigo-50"
+              class="mt-2 flex h-10 items-center justify-center rounded-2xl bg-paper text-sm font-bold text-brand-700 hover:bg-brand-50"
             >
               See all courses →
             </a>
@@ -79,14 +79,14 @@
     </nav>
 
     <div class="ml-auto flex items-center gap-4">
-      <a href={telHref} class="hidden items-center gap-2 text-sm font-bold text-ink hover:text-indigo-700 lg:flex">
-        <Phone class="h-4 w-4 text-indigo-600" />{INSTITUTE.phoneDisplay}
+      <a href={telHref} class="hidden items-center gap-2 text-sm font-bold text-ink hover:text-brand-700 lg:flex">
+        <Phone class="h-4 w-4 text-brand-600" />{INSTITUTE.phoneDisplay}
       </a>
       <button
         type="button"
         onclick={onContact}
         aria-haspopup="dialog"
-        class="tap-target h-11 rounded-full bg-ink px-5 text-sm font-bold text-white shadow-md shadow-ink/20 transition hover:bg-indigo-700 active:scale-95"
+        class="tap-target h-11 rounded-full bg-ink px-5 text-sm font-bold text-white shadow-md shadow-ink/20 transition hover:bg-brand-700 active:scale-95"
       >
         Enquire
       </button>

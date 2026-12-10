@@ -10,7 +10,7 @@
   let { open, course = '', onClose }: { open: boolean; course?: string; onClose: () => void } = $props();
 
   const waHref = $derived(whatsappHref(course));
-  const rowClass = 'flex min-h-[56px] items-center gap-3 rounded-2xl bg-paper px-3 py-2 ring-1 ring-line transition hover:bg-white hover:ring-indigo-200 active:scale-[0.98]';
+  const rowClass = 'flex min-h-[56px] items-center gap-3 rounded-2xl bg-paper px-3 py-2 ring-1 ring-line transition hover:bg-white hover:ring-brand-200 active:scale-[0.98]';
 </script>
 
 <BottomSheet {open} {onClose} label="Contact options">
@@ -44,14 +44,14 @@
       </span>
     </a>
     <a href={telHref} class={rowClass}>
-      <span class="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-indigo-600 text-white"><Phone class="h-5 w-5" /></span>
+      <span class="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-brand-600 text-white"><Phone class="h-5 w-5" /></span>
       <span>
         <span class="block text-fluid-sm font-bold text-ink">Call us</span>
         <span class="block text-fluid-xs text-ink-muted">{INSTITUTE.phoneDisplay}</span>
       </span>
     </a>
     <a href={INSTITUTE.instagramUrl} target="_blank" rel="noreferrer" class={rowClass}>
-      <span class="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-gradient-to-tr from-amber-400 via-rose-500 to-purple-600 text-white">
+      <span class="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-gradient-to-tr from-accent-400 via-rose-500 to-purple-600 text-white">
         <Instagram class="h-5 w-5" />
       </span>
       <span>
