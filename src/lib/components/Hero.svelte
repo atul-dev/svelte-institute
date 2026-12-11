@@ -1,7 +1,6 @@
 <script lang="ts">
   import { COURSES, HERO, INSTITUTE } from '$lib/data';
   import Check from '$lib/icons/Check.svelte';
-  import Clock from '$lib/icons/Clock.svelte';
   import Logo from './Logo.svelte';
   import SkeletonImage from './SkeletonImage.svelte';
 
@@ -117,11 +116,6 @@
           <span class="block text-sm font-bold text-ink">Free demo class</span>
           <span class="block text-xs text-ink-muted">Try before you join</span>
         </span>
-      </div>
-      <div
-        class="absolute -top-4 right-4 hidden items-center gap-2 rounded-full bg-ink px-4 py-2 text-xs font-bold text-white shadow-lg sm:flex"
-      >
-        <Clock class="h-4 w-4 text-accent-300" /> Morning &amp; evening batches
       </div>
     </figure>
   </div>

@@ -8,21 +8,42 @@ The full spec it was built from is in [`docs/`](docs/README.md).
 
 ## Design
 
-- **Logo:** the Digitrum logo (pixelated "D" with a play button), recoloured to the site palette:
-  an indigo gradient "D" with an amber play button, wordmark DIGI ink + TRUM indigo. The
-  originals (navy/orange) are in `docs/brand/`; vector traces are in `static/brand/`
-  (`digitrum-mark.svg` and `digitrum-wordmark.svg` are the source traces; `digitrum-logo.svg`,
-  `digitrum-logo-white.svg` and the `-indigo` files are recoloured exports). Colours live in
-  `scripts/brand.mjs`; `node scripts/brand-components.mjs` rebuilds `LogoMark.svelte` +
-  `LogoWordmark.svelte` (pass `dark` for the white version) and `node scripts/brand-icons.mjs`
-  rebuilds the favicon and iPhone icon.
+- **Logo:** the original Digitrum logo in its own navy `#012360` and orange `#F77601`
+  (navy turns white on dark backgrounds such as the footer). The original images are in
+  `docs/brand/`. They were traced into vector shapes (`static/brand/digitrum-mark.svg`,
+  `static/brand/digitrum-wordmark.svg`), with each shape tagged `navy` or `orange`, so the logo
+  stays sharp at any size and its colours are set in code rather than baked into a picture.
+  To change logo colours, edit `NAVY` / `ORANGE` / `COLORS` in `scripts/brand.mjs`, then run:
+  `node scripts/brand-components.mjs` (site logo: `LogoMark.svelte` + `LogoWordmark.svelte`),
+  `node scripts/brand-lockups.mjs` (`static/brand/digitrum-logo*.svg`),
+  `node scripts/brand-icons.mjs` (favicon, iPhone icon) and
+  `node scripts/process-photos.mjs <photos-folder>` (link-preview image).
 - **Colours:** ink `#0E1530` (`ink`), indigo `#4F46E5` (`brand-*`) and amber `#FBBF24` (`accent-*`)
   on a warm paper `#FAF7F2` background. Defined in `tailwind.config.js`.
-- **Buttons** (`src/app.css`): `btn` + `btn-primary` (indigo — every main action: Enquire,
-  Join now, Get directions), `btn-navy` (solid ink), `btn-accent` (amber, only on the dark
-  "Book a free demo" band) or `btn-outline` (View details, See courses). Ticks are green (`emerald-500`).
+- **Buttons** (`src/app.css`, the `.btn-*` classes): `btn-primary` (indigo — Enquire / Join now,
+  Get directions), `btn-navy` (solid ink — Enquire in the top bar), `btn-accent`
+  (amber — Book a free demo on the dark band) and `btn-outline` (View details, See courses).
+  Ticks are green (`emerald-500`). See "Trying other button colours" below.
 - **Type:** Bricolage Grotesque (headings) + Plus Jakarta Sans (body), from Google Fonts.
 - **Motif:** a subtle dot grid and small amber "pixels", echoing the logo.
+
+### Trying other button colours
+
+All button colours are in one place, `src/app.css`:
+
+```css
+.btn-primary { @apply bg-brand-600 text-white shadow-lg shadow-brand-600/25 hover:bg-brand-700; }
+```
+
+- Swap a colour name for another [Tailwind colour](https://v3.tailwindcss.com/docs/customizing-colors)
+  (`bg-teal-600`, `hover:bg-teal-700`, ...) or any hex code in square brackets
+  (`bg-[#012360] hover:bg-[#0A3A85]`). `bg-` is the fill, `text-` the label, `hover:bg-` the
+  colour under the mouse.
+- To change the whole theme at once, edit the `brand` (indigo), `accent` (amber) or `ink`
+  values in `tailwind.config.js`; every button, link and highlight using them follows.
+- Run `npm run dev` and open the link it prints: the page updates as soon as you save.
+- Keep enough contrast between fill and label (dark text on light fills, white on dark);
+  `npm run test:e2e` runs an accessibility check that flags low contrast.
 
 ## Quick start
 

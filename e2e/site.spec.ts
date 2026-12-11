@@ -69,6 +69,7 @@ test.describe('hero', () => {
   test('no batch-start badge and no durations', async ({ page }) => {
     const text = await page.locator('body').innerText();
     expect(text).not.toMatch(/New batch starts/i);
+    expect(text).not.toMatch(/morning (&|and) evening/i);
     expect(text).not.toMatch(/\b\d+[- ]months?\b/i);
   });
 

@@ -1,7 +1,6 @@
 <script lang="ts">
   import type { Course } from '$lib/data';
   import Check from '$lib/icons/Check.svelte';
-  import Clock from '$lib/icons/Clock.svelte';
   import Close from '$lib/icons/Close.svelte';
   import { asset } from '$lib/paths';
   import BottomSheet from './BottomSheet.svelte';
@@ -72,12 +71,11 @@
 
     <img src={asset(c.img)} alt="{c.title} course" decoding="async" class="mt-4 aspect-[16/9] w-full rounded-2xl bg-brand-50 object-cover" />
 
-    <div class="mt-4 flex flex-wrap gap-2 text-fluid-xs">
-      <span class="inline-flex items-center gap-1.5 rounded-full bg-paper px-3 py-1.5 font-semibold text-ink-soft ring-1 ring-line"><Clock class="h-3.5 w-3.5 text-brand-500" />{c.schedule}</span>
-      {#if c.level}
+    {#if c.level}
+      <div class="mt-4 flex flex-wrap gap-2 text-fluid-xs">
         <span class="rounded-full bg-brand-50 px-3 py-1.5 font-semibold text-brand-700">{c.level}</span>
-      {/if}
-    </div>
+      </div>
+    {/if}
 
     <p class="mt-4 text-fluid-sm text-ink-soft">{c.overview ?? c.desc}</p>
 

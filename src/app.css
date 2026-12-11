@@ -40,7 +40,9 @@
   }
 }
 
-/* Buttons: one system. Indigo for actions, ink for secondary solids, amber only on dark bands. */
+/* Buttons: one system. Indigo for actions, ink for secondary solids, amber only on dark bands.
+   Edit the colours here to try your own: bg- = fill, text- = label, hover:bg- = on hover.
+   brand / accent / ink are defined in tailwind.config.js; any hex works too, e.g. bg-[#012360]. */
 @layer components {
   .btn {
     @apply inline-flex min-h-[44px] min-w-[44px] items-center justify-center gap-2 font-bold transition duration-200 active:scale-[0.97];
