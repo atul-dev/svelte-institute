@@ -127,8 +127,13 @@ domain root or a sub-path.
    public in *Settings → General → Danger zone*, or use one of the hosts below.
 2. *Settings → Pages → Build and deployment → Source:* **GitHub Actions**.
 3. Push (or run the workflow by hand). The site appears at `https://<user>.github.io/<repo>/`.
-4. Custom domain later: add it under *Settings → Pages*, and set a repository variable `BASE_PATH`
-   to an empty value.
+4. Custom domain (www.digitrum.in, DNS at Hostinger):
+   - DNS: four `A` records for `@` → `185.199.108.153`, `185.199.109.153`, `185.199.110.153`,
+     `185.199.111.153`, and a `CNAME` for `www` → `<user>.github.io` (remove any other `@` A/AAAA
+     records and any other `www` record).
+   - Verify the domain under your GitHub profile *Settings → Pages* (protects against takeover).
+   - Repo *Settings → Pages → Custom domain:* `www.digitrum.in`, then tick **Enforce HTTPS**.
+   - Re-run the deploy workflow: it asks Pages for the base path, so it now builds for the domain root.
 
 **Free hosts that also work with a private repo** — Cloudflare Pages, Netlify or Vercel: import the
 GitHub repo, build command `npm run build`, output directory `build`.

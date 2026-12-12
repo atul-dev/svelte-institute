@@ -28,11 +28,14 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm test
-      # Project sites live at https://<user>.github.io/<repo>/ . Set the repo variable
-      # BASE_PATH to an empty value once a custom domain (www.digitrum.in) is connected.
+      # Ask Pages where the site lives: "/<repo>" on <user>.github.io, or "" once a custom
+      # domain (www.digitrum.in) is set in Settings -> Pages. Re-run this workflow after
+      # adding or removing the custom domain.
+      - id: pages
+        uses: actions/configure-pages@v5
       - run: npm run build
         env:
-          BASE_PATH: ${{ vars.BASE_PATH != null && vars.BASE_PATH || format('/{0}', github.event.repository.name) }}
+          BASE_PATH: ${{ steps.pages.outputs.base_path }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: build
